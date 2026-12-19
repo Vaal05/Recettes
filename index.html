@@ -400,6 +400,7 @@ $('expBtn').onclick=async()=>{try{const photos={};for(const r of R)if(r.photo){c
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nm;document.body.appendChild(a);a.click();a.remove();toast('Sauvegarde téléchargée')}catch(e){if(e?.name!=='AbortError')toast('Export impossible')}};
 $('impBtn').onclick=()=>$('impIn').click();
 $('impIn').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const d=JSON.parse(await f.text());if(d.app!=='livre-recettes'||!Array.isArray(d.recettes))throw 0;
+  if(d.type==='ajout'){const nv=d.recettes.filter(x=>x&&x.id&&x.nom);let n=0;for(const x of nv){const i=R.findIndex(r=>r.id===x.id);if(i<0){R.push(x);n++}}await saveR();renderChips();renderList();toast(n?n+' nouvelle'+(n>1?'s':'')+' recette'+(n>1?'s':'')+' ajoutée'+(n>1?'s':''):'Ces recettes sont déjà dans ton livre');return}
   if(!await ask('Remplacer ton livre par cette sauvegarde ('+d.recettes.length+' recettes) ?'))return;
   for(const[k,u]of Object.entries(d.photos||{})){const bl=await (await fetch(u)).blob();await ip('photos',k,bl);PH[k]=URL.createObjectURL(bl)}
   R=d.recettes;C=d.courses||[];await saveR();await saveC();renderChips();renderList();renderCart();toast('Sauvegarde importée')}catch(err){toast('Ce fichier n\'est pas une sauvegarde valide')}};
