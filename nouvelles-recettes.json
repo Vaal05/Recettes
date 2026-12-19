@@ -135,6 +135,67 @@
       "fav": false,
       "photo": null,
       "photoUrl": "photos/gateau-vanille.jpg"
+    },
+    {
+      "id": "chocolat-viennois",
+      "nom": "Chocolat viennois",
+      "emoji": "☕",
+      "cat": "Boisson",
+      "diff": "Facile",
+      "portions": 4,
+      "actif": 20,
+      "cuisson": 10,
+      "auteur": "franceinter",
+      "tags": [
+        "Hiver",
+        "Gourmand"
+      ],
+      "desc": "La crème de la crème du chocolat chaud : un chocolat épais et intense, au noir et au lait, avec une pointe de café, coiffé d'une chantilly maison à la vanille.",
+      "ingredients": [
+        "## Pour le chocolat",
+        "250 mL de lait entier",
+        "250 mL de crème liquide",
+        "100 g de chocolat noir à 75 % de cacao",
+        "50 g de chocolat au lait",
+        "1 c. à soupe de cacao en poudre",
+        "1 c. à soupe de sucre",
+        "1 c. à soupe de café noir",
+        "## Pour la chantilly",
+        "200 mL de crème liquide (30 à 35 % de matières grasses)",
+        "1 c. à soupe de sucre",
+        "1 gousse de vanille",
+        "## Pour la décoration",
+        "Un peu de chocolat à râper"
+      ],
+      "etapes": [
+        "Dans une casserole, verse le lait et la crème liquide et porte à ébullition, en remuant de temps en temps au fouet.",
+        "Dès l'ébullition, ajoute le chocolat noir, le chocolat au lait, le cacao en poudre, le sucre et le café. Mélange au fouet jusqu'à ce que le chocolat épaississe, puis baisse le feu.",
+        "Dans un saladier, verse la crème liquide bien froide. Fends la gousse de vanille, gratte les graines avec la pointe d'un couteau et ajoute-les à la crème.",
+        "Fouette au batteur électrique jusqu'à ce que la crème devienne ferme et bien onctueuse. Ajoute le sucre et fouette encore un peu.",
+        "Verse le chocolat chaud dans de jolis verres en laissant 2 cm de marge, puis dépose deux belles cuillères à soupe de chantilly.",
+        "Râpe un peu de chocolat directement au-dessus pour la décoration."
+      ],
+      "astuces": [
+        "Pour une chantilly qui monte bien, la crème, le saladier et les fouets doivent être très froids (10 min au congélateur pour le saladier).",
+        "Hache le chocolat avant de l'ajouter : il fondra plus vite et sans grumeaux.",
+        "Au Québec, prends de la crème à fouetter 35 % pour la chantilly.",
+        "Pas fan de café ? Tu peux l'enlever, il sert surtout à rehausser le goût du chocolat."
+      ],
+      "conservation": [
+        "Le chocolat se garde 2 jours au frigo dans un contenant fermé ; réchauffe-le doucement en fouettant.",
+        "La chantilly est meilleure tout de suite ; elle tient quelques heures au frigo, couverte."
+      ],
+      "notes": "Recette de France Inter (Instagram), pour 4 belles tasses. Temps de préparation et de cuisson estimés, ils ne sont pas indiqués dans la recette.",
+      "nutri": {
+        "kcal": 600,
+        "P": 8,
+        "G": 27,
+        "L": 51,
+        "F": 3
+      },
+      "note": 0,
+      "fav": false,
+      "photo": null
     }
   ]
 }
