@@ -1,0 +1,80 @@
+{
+ "app": "livre-recettes",
+ "recettes": [
+  {
+   "id": "tartelettes-fraises-vanille",
+   "nom": "Tartelettes fraises & crème vanille",
+   "emoji": "🍓",
+   "cat": "Dessert",
+   "diff": "Moyenne",
+   "portions": 6,
+   "actif": 45,
+   "cuisson": 20,
+   "auteur": "les_recettes_de_joanna",
+   "tags": [
+    "À partager"
+   ],
+   "desc": "Un sablé breton tout beurré, une crème diplomate à la vanille pochée en petites rosaces et trois fraises par-dessus : la tartelette du printemps.",
+   "ingredients": [
+    "## Sablé breton",
+    "2 jaunes d'œufs",
+    "60 g de sucre",
+    "100 g de beurre demi-sel pommade",
+    "130 g de farine",
+    "6 g de levure chimique",
+    "Un peu de beurre et de farine pour les cercles",
+    "## Crème pâtissière",
+    "250 mL de lait (sans lactose possible)",
+    "1 gousse de vanille",
+    "2 jaunes d'œufs",
+    "30 g de sucre",
+    "10 g de Maïzena",
+    "## Crème montée",
+    "50 g de mascarpone",
+    "100 g de crème liquide entière (35 %)",
+    "## Garniture",
+    "18 petites fraises rondes (3 par tartelette)"
+   ],
+   "etapes": [
+    "Sablé : mélange les jaunes et le sucre, puis ajoute le beurre pommade et mélange au fouet.",
+    "Verse la farine et la levure, et mélange avec les mains jusqu'à obtenir une pâte homogène.",
+    "Beurre et farine des cercles à tartelettes, puis pose-les sur une plaque recouverte de papier cuisson.",
+    "Répartis la pâte dans les cercles sur environ 2,5 cm d'épaisseur. Tapote avec les doigts pour avoir une surface lisse.",
+    "Enfourne 13 à 15 min à 180 °C (350 °F), chaleur tournante. Laisse refroidir les sablés avant de les démouler.",
+    "Crème pâtissière : fends la gousse de vanille, gratte les graines et mets-les dans le lait avec la gousse.",
+    "Fais bouillir le lait vanillé. Pendant ce temps, mélange les jaunes, le sucre et la Maïzena.",
+    "Verse une partie du lait bouillant sur le mélange aux jaunes en fouettant, puis remets le tout dans la casserole à feu moyen. Fouette sans arrêt jusqu'à ce que la crème épaississe.",
+    "Verse la crème dans un plat, filme-la au contact et laisse-la refroidir complètement au frigo (environ 1 h).",
+    "Monte au batteur le mascarpone avec la crème liquide bien froide, jusqu'à ce qu'elle se tienne.",
+    "Fouette la crème pâtissière froide pour la détendre, puis incorpore la crème montée à la maryse. Mélange bien : c'est ta crème diplomate.",
+    "Mets une partie de la crème dans une poche à douille lisse, le reste dans une poche à douille cannelée (15 dents).",
+    "Poche la crème en petites rosaces sur les sablés refroidis, en alternant les deux douilles. Dépose trois fraises sur le dessus."
+   ],
+   "astuces": [
+    "Fais la crème pâtissière en premier, ou même la veille : c'est elle qui demande le plus de temps de refroidissement.",
+    "Crème liquide, mascarpone et bol bien froids : la crème monte plus vite et se tient mieux.",
+    "Pas de cercles à tartelettes ? Un moule à muffins beurré et fariné fait l'affaire, avec des sablés un peu plus hauts.",
+    "Pas de gousse de vanille ? 1 c. à thé d'extrait de vanille, ajouté hors du feu.",
+    "Fraises : choisis-les petites et bien rondes, et ne les lave qu'au dernier moment pour qu'elles ne rendent pas d'eau.",
+    "Lactose : le lait existe en version sans lactose ; le mascarpone et la crème en contiennent."
+   ],
+   "conservation": [
+    "Sablés seuls : quelques jours dans une boîte en métal.",
+    "Crème diplomate : au frigo, filmée, à utiliser dans les 24 h.",
+    "Tartelettes montées : au frigo, à déguster le jour même, sinon le sablé ramollit et les fraises rendent de l'eau.",
+    "Ne se congèle pas une fois montées."
+   ],
+   "notes": "Recette de les_recettes_de_joanna (Instagram). Nombre de tartelettes non précisé dans la recette d'origine : 6 est une estimation, à ajuster après le premier essai selon la taille de tes cercles.",
+   "nutri": {
+    "kcal": 435,
+    "P": 6,
+    "G": 38,
+    "L": 28,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  }
+ ]
+}
