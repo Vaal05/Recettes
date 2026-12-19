@@ -409,9 +409,12 @@ $('impIn').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)
     for(const x of R)if(x.photo){const b=await ig('photos',x.photo);if(b)PH[x.photo]=URL.createObjectURL(b)}}
   catch(e){R=SEED;toast('Stockage indisponible : les changements ne seront pas gardés')}
   renderChips();renderList();renderCart();
-  try{const d=await (await fetch('nouvelles-recettes.json',{cache:'no-store'})).json();const vu=LS.get('recettesRecues',[]);let n=0;
-    for(const x of (d.recettes||[])){if(!x||!x.id||!x.nom||vu.includes(x.id))continue;vu.push(x.id);if(!R.some(r=>r.id===x.id)){R.push(x);n++}}
-    LS.set('recettesRecues',vu);if(n){await saveR();renderChips();renderList();toast(n+' nouvelle'+(n>1?'s':'')+' recette'+(n>1?'s':'')+' ajoutée'+(n>1?'s':''))}}catch(e){}
+  try{const d=await (await fetch('nouvelles-recettes.json',{cache:'no-store'})).json();const vu=LS.get('recettesRecues',[]),pv=LS.get('photosRecues',[]);let n=0,ch=0;
+    for(const x of (d.recettes||[])){if(!x||!x.id||!x.nom)continue;const pu=x.photoUrl;
+      if(!vu.includes(x.id)){vu.push(x.id);if(!R.some(r=>r.id===x.id)){const y={...x,photo:null};delete y.photoUrl;R.push(y);n++;ch=1}}
+      const r=R.find(r=>r.id===x.id);
+      if(pu&&!pv.includes(x.id)&&r){try{if(!r.photo){const res=await fetch(pu,{cache:'no-store'});if(!res.ok)throw 0;const bl=await res.blob();const pid=uid();await ip('photos',pid,bl);PH[pid]=URL.createObjectURL(bl);r.photo=pid;ch=1}pv.push(x.id)}catch(e){}}}
+    LS.set('recettesRecues',vu);LS.set('photosRecues',pv);if(ch){await saveR();renderChips();renderList()}if(n)toast(n+' nouvelle'+(n>1?'s':'')+' recette'+(n>1?'s':'')+' ajoutée'+(n>1?'s':''))}catch(e){}
   try{await navigator.storage?.persist?.()}catch(e){}
   if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
