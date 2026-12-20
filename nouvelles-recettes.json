@@ -1268,6 +1268,67 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "salade-green-goddess",
+   "nom": "Salade green goddess",
+   "emoji": "🥬",
+   "cat": "Salade",
+   "diff": "Facile",
+   "portions": 2,
+   "actif": 15,
+   "cuisson": 0,
+   "auteur": "giallolovesitaly",
+   "tags": [
+    "Rapide",
+    "Vegan",
+    "Sans cuisson",
+    "Healthy"
+   ],
+   "desc": "Une salade toute verte, croquante et crémeuse : laitues, concombre, épinards et oignon rouge coupés finement, enrobés d'une sauce veloutée à l'avocat, au basilic et aux noix de cajou. Parfaite pour un déjeuner frais.",
+   "ingredients": [
+    "## Salade",
+    "1 laitue iceberg",
+    "1 laitue (romaine par exemple)",
+    "1 concombre",
+    "50 g d'épinards frais",
+    "1 petit oignon rouge",
+    "## Sauce green goddess",
+    "½ avocat",
+    "1 c. à soupe de noix de cajou",
+    "1 filet de jus de citron",
+    "1 poignée de feuilles de basilic",
+    "50 ml d'huile d'olive",
+    "Sel"
+   ],
+   "etapes": [
+    "Lave et essore les laitues et les épinards.",
+    "Coupe les laitues, les épinards, le concombre et l'oignon rouge en tout petits morceaux, puis mets-les dans un grand saladier.",
+    "Dans un blender, mets le demi-avocat, les noix de cajou, le jus de citron, le basilic, l'huile d'olive et une pincée de sel.",
+    "Mixe jusqu'à obtenir une sauce bien lisse. Si elle est trop épaisse, ajoute 1 à 2 c. à soupe d'eau froide.",
+    "Verse la sauce sur les légumes, mélange bien pour que tout soit enrobé, et buon appetito !"
+   ],
+   "astuces": [
+    "Laisse tremper les noix de cajou 15 à 20 min dans de l'eau chaude avant de les mixer : la sauce sera encore plus crémeuse.",
+    "Goûte la sauce avant de la verser : un peu plus de citron ou de sel peut tout changer.",
+    "Pour un repas plus complet, ajoute des pois chiches, de la féta, du poulet grillé ou des graines de courge.",
+    "Une petite gousse d'ail ou quelques brins de ciboulette dans la sauce, c'est délicieux aussi."
+   ],
+   "conservation": [
+    "La sauce se garde 2 jours au frigo dans un bocal fermé, avec un film collé à sa surface pour qu'elle ne noircisse pas.",
+    "Les légumes coupés se gardent 1 à 2 jours au frigo. Mélange la sauce au dernier moment pour garder le croquant."
+   ],
+   "notes": "Recette de Giallo Loves Italy (Instagram @giallolovesitaly, avec @cookingwithbello), traduite de l'anglais. Le nombre de portions et le temps sont mes estimations : je compte 2 portions en plat unique pour le déjeuner, ou 4 en accompagnement. Nutrition estimée pour 2 portions, avec environ 500 g d'iceberg, 300 g de romaine, 300 g de concombre, 70 g d'oignon, 100 g d'avocat et 10 g de noix de cajou. Les 50 ml d'huile apportent à eux seuls près de la moitié des calories : réduis à 30 ml si tu veux une version plus légère. Glucides comptés hors fibres.",
+   "nutri": {
+    "kcal": 410,
+    "P": 8,
+    "G": 16,
+    "L": 33,
+    "F": 10
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
