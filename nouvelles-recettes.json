@@ -424,6 +424,120 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "banana-bread-sans-beurre",
+   "nom": "Banana bread moelleux sans beurre",
+   "emoji": "🍌",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 10,
+   "actif": 15,
+   "cuisson": 45,
+   "auteur": "lesparisdelaura",
+   "tags": [
+    "Goûter",
+    "Healthy"
+   ],
+   "desc": "Un banana bread tout moelleux et gourmand, sans beurre ni sucre raffiné : les bananes bien mûres, la compote et un filet de sirop d'érable font tout le travail, avec des pépites de chocolat pour la touche réconfortante.",
+   "ingredients": [
+    "## Pâte",
+    "3 bananes bien mûres",
+    "2 œufs",
+    "80 g de compote de pommes sans sucre ajouté",
+    "2 c. à soupe de sirop d'érable",
+    "40 ml de lait végétal",
+    "200 g de farine",
+    "1 sachet de levure chimique (11 g)",
+    "Pépites de chocolat (environ 80 g, selon ton goût)",
+    "Quelques carrés de chocolat (facultatif)",
+    "## Décoration",
+    "1 banane",
+    "Quelques pépites de chocolat"
+   ],
+   "etapes": [
+    "Préchauffe le four à 180 °C (350 °F).",
+    "Dans un saladier, écrase les 3 bananes à la fourchette, puis ajoute les œufs, la compote, le sirop d'érable et le lait végétal. Mélange bien.",
+    "Ajoute la farine et la levure, et mélange juste ce qu'il faut pour obtenir une pâte homogène.",
+    "Incorpore les pépites de chocolat. Si tu veux un cœur fondant, verse la moitié de la pâte dans le moule, dépose quelques carrés de chocolat, puis recouvre avec le reste.",
+    "Verse la pâte dans un moule à cake (chemisé de papier cuisson ou légèrement graissé). Coupe la dernière banane en deux dans la longueur, pose-la sur le dessus et parsème de quelques pépites.",
+    "Enfourne 30 min à 180 °C, puis éteins le four et laisse-le cuire encore 15 min à l'intérieur, porte fermée, pour que le cœur cuise tout doucement.",
+    "Laisse tiédir avant de démouler et de trancher."
+   ],
+   "astuces": [
+    "Plus les bananes sont mûres (bien tachetées), plus le banana bread est sucré et parfumé.",
+    "Ne mélange pas trop après avoir ajouté la farine : c'est ce qui le garde moelleux.",
+    "Vérifie la cuisson avec la pointe d'un couteau : elle doit ressortir sèche (ou juste avec un peu de chocolat fondu).",
+    "Au Québec, la levure chimique s'appelle « poudre à pâte » : un sachet de 11 g correspond à environ 2 ½ c. à thé."
+   ],
+   "conservation": [
+    "3 jours à température ambiante, bien emballé dans du film alimentaire ou une boîte hermétique.",
+    "Se congèle très bien en tranches : quelques secondes au grille-pain ou au micro-ondes et c'est comme frais."
+   ],
+   "notes": "Recette de @lesparisdelaura (Instagram, vidéo de @joladiete). Le temps de préparation, les portions (10 tranches) et la quantité de pépites sont mes hypothèses, car la recette dit « la quantité de ton choix ». Nutrition estimée par tranche avec 4 bananes moyennes au total (dont 1 pour la déco), 80 g de pépites de chocolat noir, une compote sans sucre ajouté et un lait d'amande non sucré, sans les carrés de chocolat facultatifs.",
+   "nutri": {
+    "kcal": 185,
+    "P": 4,
+    "G": 35,
+    "L": 4,
+    "F": 2.3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "fondant-creme-marrons",
+   "nom": "Fondant à la crème de marrons",
+   "emoji": "🌰",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 8,
+   "actif": 10,
+   "cuisson": 30,
+   "auteur": "belly.media",
+   "tags": [
+    "Gourmand",
+    "Hiver",
+    "Rapide"
+   ],
+   "desc": "Un fondant tout simple, 4 ingrédients et 10 minutes de préparation : la crème de marrons remplace à la fois la farine et le sucre, pour un gâteau dense, fondant et terriblement réconfortant.",
+   "ingredients": [
+    "500 g de crème de marrons",
+    "80 g de beurre",
+    "3 œufs",
+    "1 pincée de sel"
+   ],
+   "etapes": [
+    "Préchauffe le four à 180 °C (350 °F) et beurre ton moule.",
+    "Sépare les blancs des jaunes. Monte les blancs en neige ferme avec la pincée de sel.",
+    "Fais fondre le beurre, puis mélange-le avec la crème de marrons dans un second saladier. Ajoute les jaunes et mélange rapidement.",
+    "Incorpore les blancs en neige petit à petit, délicatement à la maryse, en soulevant la pâte pour ne pas les casser.",
+    "Verse la préparation dans le moule et enfourne 25 à 30 min maximum. Vérifie la cuisson avec un couteau : la lame doit ressortir à peine humide, le cœur doit rester fondant.",
+    "Laisse refroidir avant de démouler et de couper en parts."
+   ],
+   "astuces": [
+    "La crème de marrons type Clément Faugier (déjà sucrée et vanillée) est celle qui donne le goût du Marron Suisse.",
+    "Laisse le beurre fondu tiédir un peu avant de le mélanger, pour ne pas cuire les jaunes.",
+    "Il est encore meilleur le lendemain, bien froid, quand il a pris une texture presque de truffe.",
+    "Un moule d'environ 20 cm donne un fondant bien épais ; un moule plus grand demandera quelques minutes de cuisson en moins."
+   ],
+   "conservation": [
+    "3 à 4 jours au frigo, filmé ou dans une boîte hermétique.",
+    "Sors-le 15 min avant de le déguster si tu l'aimes plus tendre."
+   ],
+   "notes": "Recette de @belly.media (Instagram, vidéo de @melikefoodstory). La taille du moule (~20 cm) et les astuces sont mes ajouts. Nutrition estimée par part (1/8) avec une crème de marrons sucrée du commerce (~255 kcal/100 g) et des œufs de 50 g.",
+   "nutri": {
+    "kcal": 260,
+    "P": 3,
+    "G": 38,
+    "L": 11,
+    "F": 1.5
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/fondant-creme-marrons.jpg"
   }
  ]
 }
