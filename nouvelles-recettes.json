@@ -1,313 +1,373 @@
 {
-  "app": "livre-recettes",
-  "recettes": [
-    {
-      "id": "tartelettes-fraises-vanille",
-      "nom": "Tartelettes fraises & crème vanille",
-      "emoji": "🍓",
-      "cat": "Dessert",
-      "diff": "Moyenne",
-      "portions": 6,
-      "actif": 45,
-      "cuisson": 20,
-      "auteur": "les_recettes_de_joanna",
-      "tags": [
-        "À partager"
-      ],
-      "desc": "Un sablé breton tout beurré, une crème diplomate à la vanille pochée en petites rosaces et trois fraises par-dessus : la tartelette du printemps.",
-      "ingredients": [
-        "## Sablé breton",
-        "2 jaunes d'œufs",
-        "60 g de sucre",
-        "100 g de beurre demi-sel pommade",
-        "130 g de farine",
-        "6 g de levure chimique",
-        "Un peu de beurre et de farine pour les cercles",
-        "## Crème pâtissière",
-        "250 mL de lait (sans lactose possible)",
-        "1 gousse de vanille",
-        "2 jaunes d'œufs",
-        "30 g de sucre",
-        "10 g de Maïzena",
-        "## Crème montée",
-        "50 g de mascarpone",
-        "100 g de crème liquide entière (35 %)",
-        "## Garniture",
-        "18 petites fraises rondes (3 par tartelette)"
-      ],
-      "etapes": [
-        "Sablé : mélange les jaunes et le sucre, puis ajoute le beurre pommade et mélange au fouet.",
-        "Verse la farine et la levure, et mélange avec les mains jusqu'à obtenir une pâte homogène.",
-        "Beurre et farine des cercles à tartelettes, puis pose-les sur une plaque recouverte de papier cuisson.",
-        "Répartis la pâte dans les cercles sur environ 2,5 cm d'épaisseur. Tapote avec les doigts pour avoir une surface lisse.",
-        "Enfourne 13 à 15 min à 180 °C (350 °F), chaleur tournante. Laisse refroidir les sablés avant de les démouler.",
-        "Crème pâtissière : fends la gousse de vanille, gratte les graines et mets-les dans le lait avec la gousse.",
-        "Fais bouillir le lait vanillé. Pendant ce temps, mélange les jaunes, le sucre et la Maïzena.",
-        "Verse une partie du lait bouillant sur le mélange aux jaunes en fouettant, puis remets le tout dans la casserole à feu moyen. Fouette sans arrêt jusqu'à ce que la crème épaississe.",
-        "Verse la crème dans un plat, filme-la au contact et laisse-la refroidir complètement au frigo (environ 1 h).",
-        "Monte au batteur le mascarpone avec la crème liquide bien froide, jusqu'à ce qu'elle se tienne.",
-        "Fouette la crème pâtissière froide pour la détendre, puis incorpore la crème montée à la maryse. Mélange bien : c'est ta crème diplomate.",
-        "Mets une partie de la crème dans une poche à douille lisse, le reste dans une poche à douille cannelée (15 dents).",
-        "Poche la crème en petites rosaces sur les sablés refroidis, en alternant les deux douilles. Dépose trois fraises sur le dessus."
-      ],
-      "astuces": [
-        "Fais la crème pâtissière en premier, ou même la veille : c'est elle qui demande le plus de temps de refroidissement.",
-        "Crème liquide, mascarpone et bol bien froids : la crème monte plus vite et se tient mieux.",
-        "Pas de cercles à tartelettes ? Un moule à muffins beurré et fariné fait l'affaire, avec des sablés un peu plus hauts.",
-        "Pas de gousse de vanille ? 1 c. à thé d'extrait de vanille, ajouté hors du feu.",
-        "Fraises : choisis-les petites et bien rondes, et ne les lave qu'au dernier moment pour qu'elles ne rendent pas d'eau.",
-        "Lactose : le lait existe en version sans lactose ; le mascarpone et la crème en contiennent."
-      ],
-      "conservation": [
-        "Sablés seuls : quelques jours dans une boîte en métal.",
-        "Crème diplomate : au frigo, filmée, à utiliser dans les 24 h.",
-        "Tartelettes montées : au frigo, à déguster le jour même, sinon le sablé ramollit et les fraises rendent de l'eau.",
-        "Ne se congèle pas une fois montées."
-      ],
-      "notes": "Recette de les_recettes_de_joanna (Instagram). Nombre de tartelettes non précisé dans la recette d'origine : 6 est une estimation, à ajuster après le premier essai selon la taille de tes cercles.",
-      "nutri": {
-        "kcal": 435,
-        "P": 6,
-        "G": 38,
-        "L": 28,
-        "F": 1
-      },
-      "note": 0,
-      "fav": false,
-      "photo": null,
-      "photoUrl": "photos/tartelettes-fraises-vanille.jpg"
-    },
-    {
-      "id": "gateau-vanille",
-      "nom": "Gâteau à la vanille",
-      "emoji": "🍰",
-      "cat": "Dessert",
-      "diff": "Facile",
-      "portions": 10,
-      "actif": 15,
-      "cuisson": 40,
-      "auteur": "les_recettes_de_joanna",
-      "tags": [
-        "Goûter"
-      ],
-      "desc": "Un cake moelleux à la vanille, doré dessus et tout tendre dedans, grâce au duo beurre et huile. Simple, rapide, parfait pour le goûter.",
-      "ingredients": [
-        "2 œufs",
-        "150 g de sucre",
-        "40 g de beurre fondu",
-        "200 g de farine",
-        "120 mL de lait",
-        "60 mL d'huile (neutre)",
-        "6 g de levure chimique",
-        "1 gousse de vanille",
-        "1 c. à thé d'extrait de vanille",
-        "Un peu de beurre et de farine pour le moule"
-      ],
-      "etapes": [
-        "Préchauffe le four à 160 °C (320 °F), chaleur tournante. Beurre et farine un moule à cake.",
-        "Fouette les œufs et le sucre.",
-        "Fends la gousse de vanille en deux, gratte les graines et ajoute-les à la préparation avec l'extrait de vanille.",
-        "Verse le lait et l'huile, mélange, puis ajoute la farine et la levure. Mélange bien à nouveau.",
-        "Ajoute pour terminer le beurre fondu, pas trop chaud.",
-        "Verse la pâte dans le moule.",
-        "Enfourne 40 min. Laisse refroidir avant de démouler."
-      ],
-      "astuces": [
-        "Vérifie la cuisson avec la pointe d'un couteau : elle doit ressortir sèche. Selon ton four et ton moule, compte quelques minutes de plus.",
-        "Le beurre fondu doit être tiède, sinon il risque de cuire les œufs.",
-        "Une huile neutre (tournesol, colza) laisse toute la place à la vanille.",
-        "Pas de gousse ? Double simplement l'extrait de vanille.",
-        "Lactose : le lait existe en version sans lactose ; le beurre en contient très peu."
-      ],
-      "conservation": [
-        "3 à 4 jours à température ambiante, bien emballé dans du film ou dans une boîte hermétique.",
-        "Se congèle très bien, entier ou en tranches (jusqu'à 2 à 3 mois)."
-      ],
-      "notes": "Recette de les_recettes_de_joanna (Instagram). Le nombre de parts n'est pas indiqué : 10 tranches est une estimation pour un moule à cake classique.",
-      "nutri": {
-        "kcal": 230,
-        "P": 4,
-        "G": 30,
-        "L": 10,
-        "F": 1
-      },
-      "note": 0,
-      "fav": false,
-      "photo": null,
-      "photoUrl": "photos/gateau-vanille.jpg"
-    },
-    {
-      "id": "chocolat-viennois",
-      "nom": "Chocolat viennois",
-      "emoji": "☕",
-      "cat": "Boisson",
-      "diff": "Facile",
-      "portions": 4,
-      "actif": 20,
-      "cuisson": 10,
-      "auteur": "franceinter",
-      "tags": [
-        "Hiver",
-        "Gourmand"
-      ],
-      "desc": "La crème de la crème du chocolat chaud : un chocolat épais et intense, au noir et au lait, avec une pointe de café, coiffé d'une chantilly maison à la vanille.",
-      "ingredients": [
-        "## Pour le chocolat",
-        "250 mL de lait entier",
-        "250 mL de crème liquide",
-        "100 g de chocolat noir à 75 % de cacao",
-        "50 g de chocolat au lait",
-        "1 c. à soupe de cacao en poudre",
-        "1 c. à soupe de sucre",
-        "1 c. à soupe de café noir",
-        "## Pour la chantilly",
-        "200 mL de crème liquide (30 à 35 % de matières grasses)",
-        "1 c. à soupe de sucre",
-        "1 gousse de vanille",
-        "## Pour la décoration",
-        "Un peu de chocolat à râper"
-      ],
-      "etapes": [
-        "Dans une casserole, verse le lait et la crème liquide et porte à ébullition, en remuant de temps en temps au fouet.",
-        "Dès l'ébullition, ajoute le chocolat noir, le chocolat au lait, le cacao en poudre, le sucre et le café. Mélange au fouet jusqu'à ce que le chocolat épaississe, puis baisse le feu.",
-        "Dans un saladier, verse la crème liquide bien froide. Fends la gousse de vanille, gratte les graines avec la pointe d'un couteau et ajoute-les à la crème.",
-        "Fouette au batteur électrique jusqu'à ce que la crème devienne ferme et bien onctueuse. Ajoute le sucre et fouette encore un peu.",
-        "Verse le chocolat chaud dans de jolis verres en laissant 2 cm de marge, puis dépose deux belles cuillères à soupe de chantilly.",
-        "Râpe un peu de chocolat directement au-dessus pour la décoration."
-      ],
-      "astuces": [
-        "Pour une chantilly qui monte bien, la crème, le saladier et les fouets doivent être très froids (10 min au congélateur pour le saladier).",
-        "Hache le chocolat avant de l'ajouter : il fondra plus vite et sans grumeaux.",
-        "Au Québec, prends de la crème à fouetter 35 % pour la chantilly.",
-        "Pas fan de café ? Tu peux l'enlever, il sert surtout à rehausser le goût du chocolat."
-      ],
-      "conservation": [
-        "Le chocolat se garde 2 jours au frigo dans un contenant fermé ; réchauffe-le doucement en fouettant.",
-        "La chantilly est meilleure tout de suite ; elle tient quelques heures au frigo, couverte."
-      ],
-      "notes": "Recette de France Inter (Instagram), pour 4 belles tasses. Temps de préparation et de cuisson estimés, ils ne sont pas indiqués dans la recette.",
-      "nutri": {
-        "kcal": 600,
-        "P": 8,
-        "G": 27,
-        "L": 51,
-        "F": 3
-      },
-      "note": 0,
-      "fav": false,
-      "photo": null
-    },
-    {
-      "id": "salade-betteraves",
-      "nom": "Salade de betteraves, noix et féta",
-      "emoji": "🥗",
-      "cat": "Salade",
-      "diff": "Facile",
-      "portions": 4,
-      "actif": 15,
-      "cuisson": 0,
-      "auteur": "lesterrassesdadrien",
-      "tags": [
-        "Rapide",
-        "Végétarien",
-        "Sans cuisson"
-      ],
-      "desc": "Une salade toute simple et pleine de couleurs : des betteraves fondantes, de l'oignon rouge, des noix croquantes et de la féta, réunies par une vinaigrette au citron et à l'origan.",
-      "ingredients": [
-        "4 betteraves cuites",
-        "1 petit oignon rouge",
-        "1 poignée de noix (environ 30 g)",
-        "100 g de féta ou de fromage frais",
-        "3 c. à soupe d'huile d'olive au citron",
-        "½ citron",
-        "Sel",
-        "Poivre",
-        "Origan séché"
-      ],
-      "etapes": [
-        "Coupe les betteraves en dés ou en fines tranches.",
-        "Émince très finement l'oignon rouge.",
-        "Concasse grossièrement les noix.",
-        "Dans un saladier, prépare la sauce : le jus du ½ citron, le sel, le poivre et l'huile d'olive au citron, puis saupoudre d'origan.",
-        "Ajoute les betteraves, l'oignon et les noix à la sauce et mélange délicatement.",
-        "Parsème de féta en dés ou de fromage frais émietté, puis régale-toi !"
-      ],
-      "astuces": [
-        "Pas d'huile d'olive au citron ? Prends une huile d'olive classique et ajoute un peu de zeste de citron.",
-        "Fais griller les noix 2 à 3 min à sec dans une poêle : elles seront encore plus parfumées.",
-        "Ajoute le fromage au dernier moment pour qu'il ne se colore pas en rose.",
-        "Un peu de persil ou de menthe fraîche apporte une jolie fraîcheur."
-      ],
-      "conservation": [
-        "Se garde 2 jours au frigo dans un contenant fermé, idéalement sans le fromage ni les noix, à ajouter au moment de servir."
-      ],
-      "notes": "Recette du mois des Terrasses d'Adrien (Instagram). Les temps et la quantité de féta (100 g) ne sont pas indiqués dans la recette, ils sont estimés.",
-      "nutri": {
-        "kcal": 270,
-        "P": 7,
-        "G": 16,
-        "L": 20,
-        "F": 3
-      },
-      "note": 0,
-      "fav": false,
-      "photo": null,
-      "photoUrl": "photos/salade-betteraves.jpg"
-    },
-    {
-      "id": "gateau-chocolat-yann-couvreur",
-      "nom": "Gâteau au chocolat de Yann Couvreur",
-      "emoji": "🍫",
-      "cat": "Dessert",
-      "diff": "Facile",
-      "portions": 8,
-      "actif": 20,
-      "cuisson": 40,
-      "auteur": "franceinter",
-      "tags": [
-        "Gourmand",
-        "À partager"
-      ],
-      "desc": "Le gâteau au chocolat d'exception du pâtissier Yann Couvreur : un mélange de chocolat noir et au lait, une pointe de fleur de sel et une cuisson douce à 145 °C pour un cœur fondant.",
-      "ingredients": [
-        "200 g de chocolat noir",
-        "200 g de chocolat au lait",
-        "200 g de beurre (+ un peu pour le moule)",
-        "½ c. à café de fleur de sel",
-        "6 œufs (300 g)",
-        "190 g de sucre semoule",
-        "100 g de farine T55 (farine tout usage au Québec)",
-        "Cacao amer en poudre"
-      ],
-      "etapes": [
-        "Dans une casserole, fais fondre le beurre avec la fleur de sel.",
-        "Pendant ce temps, concasse les chocolats puis ajoute-les au beurre fondu. Laisse fondre en mélangeant régulièrement à la maryse, jusqu'à obtenir une préparation lisse et homogène.",
-        "Dans un cul-de-poule, fouette les œufs avec le sucre jusqu'à ce que le mélange blanchisse, puis incorpore la farine tamisée.",
-        "Ajoute la préparation au chocolat et mélange soigneusement.",
-        "Préchauffe le four à 145 °C (environ 290 °F).",
-        "Verse l'appareil dans un moule de 20 cm de diamètre, graissé et chemisé de papier sulfurisé.",
-        "Fais cuire 40 minutes.",
-        "Sors le gâteau du four et laisse-le refroidir complètement avant de saupoudrer le dessus de cacao amer."
-      ],
-      "astuces": [
-        "Ne coupe pas le gâteau tiède : en refroidissant, il se raffermit et prend sa texture fondante.",
-        "Laisse le chocolat fondu tiédir un peu avant de l'ajouter aux œufs pour qu'ils ne cuisent pas.",
-        "Saupoudre le cacao à travers une petite passoire pour un voile bien régulier."
-      ],
-      "conservation": [
-        "Se garde 3 à 4 jours sous cloche ou bien emballé, à température ambiante ou au frigo. Sors-le 30 min avant de le déguster s'il était au frais."
-      ],
-      "notes": "Recette de Yann Couvreur, partagée par France Inter et validée par François-Régis Gaudry (Instagram). Le temps de préparation (20 min) est estimé. Nutrition estimée avec un chocolat noir à environ 60-70 % de cacao, sans compter le cacao de finition.",
-      "nutri": {
-        "kcal": 655,
-        "P": 10,
-        "G": 57,
-        "L": 42,
-        "F": 3
-      },
-      "note": 0,
-      "fav": false,
-      "photo": null
-    }
-  ]
+ "app": "livre-recettes",
+ "recettes": [
+  {
+   "id": "tartelettes-fraises-vanille",
+   "nom": "Tartelettes fraises & crème vanille",
+   "emoji": "🍓",
+   "cat": "Dessert",
+   "diff": "Moyenne",
+   "portions": 6,
+   "actif": 45,
+   "cuisson": 20,
+   "auteur": "les_recettes_de_joanna",
+   "tags": [
+    "À partager"
+   ],
+   "desc": "Un sablé breton tout beurré, une crème diplomate à la vanille pochée en petites rosaces et trois fraises par-dessus : la tartelette du printemps.",
+   "ingredients": [
+    "## Sablé breton",
+    "2 jaunes d'œufs",
+    "60 g de sucre",
+    "100 g de beurre demi-sel pommade",
+    "130 g de farine",
+    "6 g de levure chimique",
+    "Un peu de beurre et de farine pour les cercles",
+    "## Crème pâtissière",
+    "250 mL de lait (sans lactose possible)",
+    "1 gousse de vanille",
+    "2 jaunes d'œufs",
+    "30 g de sucre",
+    "10 g de Maïzena",
+    "## Crème montée",
+    "50 g de mascarpone",
+    "100 g de crème liquide entière (35 %)",
+    "## Garniture",
+    "18 petites fraises rondes (3 par tartelette)"
+   ],
+   "etapes": [
+    "Sablé : mélange les jaunes et le sucre, puis ajoute le beurre pommade et mélange au fouet.",
+    "Verse la farine et la levure, et mélange avec les mains jusqu'à obtenir une pâte homogène.",
+    "Beurre et farine des cercles à tartelettes, puis pose-les sur une plaque recouverte de papier cuisson.",
+    "Répartis la pâte dans les cercles sur environ 2,5 cm d'épaisseur. Tapote avec les doigts pour avoir une surface lisse.",
+    "Enfourne 13 à 15 min à 180 °C (350 °F), chaleur tournante. Laisse refroidir les sablés avant de les démouler.",
+    "Crème pâtissière : fends la gousse de vanille, gratte les graines et mets-les dans le lait avec la gousse.",
+    "Fais bouillir le lait vanillé. Pendant ce temps, mélange les jaunes, le sucre et la Maïzena.",
+    "Verse une partie du lait bouillant sur le mélange aux jaunes en fouettant, puis remets le tout dans la casserole à feu moyen. Fouette sans arrêt jusqu'à ce que la crème épaississe.",
+    "Verse la crème dans un plat, filme-la au contact et laisse-la refroidir complètement au frigo (environ 1 h).",
+    "Monte au batteur le mascarpone avec la crème liquide bien froide, jusqu'à ce qu'elle se tienne.",
+    "Fouette la crème pâtissière froide pour la détendre, puis incorpore la crème montée à la maryse. Mélange bien : c'est ta crème diplomate.",
+    "Mets une partie de la crème dans une poche à douille lisse, le reste dans une poche à douille cannelée (15 dents).",
+    "Poche la crème en petites rosaces sur les sablés refroidis, en alternant les deux douilles. Dépose trois fraises sur le dessus."
+   ],
+   "astuces": [
+    "Fais la crème pâtissière en premier, ou même la veille : c'est elle qui demande le plus de temps de refroidissement.",
+    "Crème liquide, mascarpone et bol bien froids : la crème monte plus vite et se tient mieux.",
+    "Pas de cercles à tartelettes ? Un moule à muffins beurré et fariné fait l'affaire, avec des sablés un peu plus hauts.",
+    "Pas de gousse de vanille ? 1 c. à thé d'extrait de vanille, ajouté hors du feu.",
+    "Fraises : choisis-les petites et bien rondes, et ne les lave qu'au dernier moment pour qu'elles ne rendent pas d'eau.",
+    "Lactose : le lait existe en version sans lactose ; le mascarpone et la crème en contiennent."
+   ],
+   "conservation": [
+    "Sablés seuls : quelques jours dans une boîte en métal.",
+    "Crème diplomate : au frigo, filmée, à utiliser dans les 24 h.",
+    "Tartelettes montées : au frigo, à déguster le jour même, sinon le sablé ramollit et les fraises rendent de l'eau.",
+    "Ne se congèle pas une fois montées."
+   ],
+   "notes": "Recette de les_recettes_de_joanna (Instagram). Nombre de tartelettes non précisé dans la recette d'origine : 6 est une estimation, à ajuster après le premier essai selon la taille de tes cercles.",
+   "nutri": {
+    "kcal": 435,
+    "P": 6,
+    "G": 38,
+    "L": 28,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/tartelettes-fraises-vanille.jpg"
+  },
+  {
+   "id": "gateau-vanille",
+   "nom": "Gâteau à la vanille",
+   "emoji": "🍰",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 10,
+   "actif": 15,
+   "cuisson": 40,
+   "auteur": "les_recettes_de_joanna",
+   "tags": [
+    "Goûter"
+   ],
+   "desc": "Un cake moelleux à la vanille, doré dessus et tout tendre dedans, grâce au duo beurre et huile. Simple, rapide, parfait pour le goûter.",
+   "ingredients": [
+    "2 œufs",
+    "150 g de sucre",
+    "40 g de beurre fondu",
+    "200 g de farine",
+    "120 mL de lait",
+    "60 mL d'huile (neutre)",
+    "6 g de levure chimique",
+    "1 gousse de vanille",
+    "1 c. à thé d'extrait de vanille",
+    "Un peu de beurre et de farine pour le moule"
+   ],
+   "etapes": [
+    "Préchauffe le four à 160 °C (320 °F), chaleur tournante. Beurre et farine un moule à cake.",
+    "Fouette les œufs et le sucre.",
+    "Fends la gousse de vanille en deux, gratte les graines et ajoute-les à la préparation avec l'extrait de vanille.",
+    "Verse le lait et l'huile, mélange, puis ajoute la farine et la levure. Mélange bien à nouveau.",
+    "Ajoute pour terminer le beurre fondu, pas trop chaud.",
+    "Verse la pâte dans le moule.",
+    "Enfourne 40 min. Laisse refroidir avant de démouler."
+   ],
+   "astuces": [
+    "Vérifie la cuisson avec la pointe d'un couteau : elle doit ressortir sèche. Selon ton four et ton moule, compte quelques minutes de plus.",
+    "Le beurre fondu doit être tiède, sinon il risque de cuire les œufs.",
+    "Une huile neutre (tournesol, colza) laisse toute la place à la vanille.",
+    "Pas de gousse ? Double simplement l'extrait de vanille.",
+    "Lactose : le lait existe en version sans lactose ; le beurre en contient très peu."
+   ],
+   "conservation": [
+    "3 à 4 jours à température ambiante, bien emballé dans du film ou dans une boîte hermétique.",
+    "Se congèle très bien, entier ou en tranches (jusqu'à 2 à 3 mois)."
+   ],
+   "notes": "Recette de les_recettes_de_joanna (Instagram). Le nombre de parts n'est pas indiqué : 10 tranches est une estimation pour un moule à cake classique.",
+   "nutri": {
+    "kcal": 230,
+    "P": 4,
+    "G": 30,
+    "L": 10,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/gateau-vanille.jpg"
+  },
+  {
+   "id": "chocolat-viennois",
+   "nom": "Chocolat viennois",
+   "emoji": "☕",
+   "cat": "Boisson",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 20,
+   "cuisson": 10,
+   "auteur": "franceinter",
+   "tags": [
+    "Hiver",
+    "Gourmand"
+   ],
+   "desc": "La crème de la crème du chocolat chaud : un chocolat épais et intense, au noir et au lait, avec une pointe de café, coiffé d'une chantilly maison à la vanille.",
+   "ingredients": [
+    "## Pour le chocolat",
+    "250 mL de lait entier",
+    "250 mL de crème liquide",
+    "100 g de chocolat noir à 75 % de cacao",
+    "50 g de chocolat au lait",
+    "1 c. à soupe de cacao en poudre",
+    "1 c. à soupe de sucre",
+    "1 c. à soupe de café noir",
+    "## Pour la chantilly",
+    "200 mL de crème liquide (30 à 35 % de matières grasses)",
+    "1 c. à soupe de sucre",
+    "1 gousse de vanille",
+    "## Pour la décoration",
+    "Un peu de chocolat à râper"
+   ],
+   "etapes": [
+    "Dans une casserole, verse le lait et la crème liquide et porte à ébullition, en remuant de temps en temps au fouet.",
+    "Dès l'ébullition, ajoute le chocolat noir, le chocolat au lait, le cacao en poudre, le sucre et le café. Mélange au fouet jusqu'à ce que le chocolat épaississe, puis baisse le feu.",
+    "Dans un saladier, verse la crème liquide bien froide. Fends la gousse de vanille, gratte les graines avec la pointe d'un couteau et ajoute-les à la crème.",
+    "Fouette au batteur électrique jusqu'à ce que la crème devienne ferme et bien onctueuse. Ajoute le sucre et fouette encore un peu.",
+    "Verse le chocolat chaud dans de jolis verres en laissant 2 cm de marge, puis dépose deux belles cuillères à soupe de chantilly.",
+    "Râpe un peu de chocolat directement au-dessus pour la décoration."
+   ],
+   "astuces": [
+    "Pour une chantilly qui monte bien, la crème, le saladier et les fouets doivent être très froids (10 min au congélateur pour le saladier).",
+    "Hache le chocolat avant de l'ajouter : il fondra plus vite et sans grumeaux.",
+    "Au Québec, prends de la crème à fouetter 35 % pour la chantilly.",
+    "Pas fan de café ? Tu peux l'enlever, il sert surtout à rehausser le goût du chocolat."
+   ],
+   "conservation": [
+    "Le chocolat se garde 2 jours au frigo dans un contenant fermé ; réchauffe-le doucement en fouettant.",
+    "La chantilly est meilleure tout de suite ; elle tient quelques heures au frigo, couverte."
+   ],
+   "notes": "Recette de France Inter (Instagram), pour 4 belles tasses. Temps de préparation et de cuisson estimés, ils ne sont pas indiqués dans la recette.",
+   "nutri": {
+    "kcal": 600,
+    "P": 8,
+    "G": 27,
+    "L": 51,
+    "F": 3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "salade-betteraves",
+   "nom": "Salade de betteraves, noix et féta",
+   "emoji": "🥗",
+   "cat": "Salade",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 0,
+   "auteur": "lesterrassesdadrien",
+   "tags": [
+    "Rapide",
+    "Végétarien",
+    "Sans cuisson"
+   ],
+   "desc": "Une salade toute simple et pleine de couleurs : des betteraves fondantes, de l'oignon rouge, des noix croquantes et de la féta, réunies par une vinaigrette au citron et à l'origan.",
+   "ingredients": [
+    "4 betteraves cuites",
+    "1 petit oignon rouge",
+    "1 poignée de noix (environ 30 g)",
+    "100 g de féta ou de fromage frais",
+    "3 c. à soupe d'huile d'olive au citron",
+    "½ citron",
+    "Sel",
+    "Poivre",
+    "Origan séché"
+   ],
+   "etapes": [
+    "Coupe les betteraves en dés ou en fines tranches.",
+    "Émince très finement l'oignon rouge.",
+    "Concasse grossièrement les noix.",
+    "Dans un saladier, prépare la sauce : le jus du ½ citron, le sel, le poivre et l'huile d'olive au citron, puis saupoudre d'origan.",
+    "Ajoute les betteraves, l'oignon et les noix à la sauce et mélange délicatement.",
+    "Parsème de féta en dés ou de fromage frais émietté, puis régale-toi !"
+   ],
+   "astuces": [
+    "Pas d'huile d'olive au citron ? Prends une huile d'olive classique et ajoute un peu de zeste de citron.",
+    "Fais griller les noix 2 à 3 min à sec dans une poêle : elles seront encore plus parfumées.",
+    "Ajoute le fromage au dernier moment pour qu'il ne se colore pas en rose.",
+    "Un peu de persil ou de menthe fraîche apporte une jolie fraîcheur."
+   ],
+   "conservation": [
+    "Se garde 2 jours au frigo dans un contenant fermé, idéalement sans le fromage ni les noix, à ajouter au moment de servir."
+   ],
+   "notes": "Recette du mois des Terrasses d'Adrien (Instagram). Les temps et la quantité de féta (100 g) ne sont pas indiqués dans la recette, ils sont estimés.",
+   "nutri": {
+    "kcal": 270,
+    "P": 7,
+    "G": 16,
+    "L": 20,
+    "F": 3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/salade-betteraves.jpg"
+  },
+  {
+   "id": "gateau-chocolat-yann-couvreur",
+   "nom": "Gâteau au chocolat de Yann Couvreur",
+   "emoji": "🍫",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 8,
+   "actif": 20,
+   "cuisson": 40,
+   "auteur": "franceinter",
+   "tags": [
+    "Gourmand",
+    "À partager"
+   ],
+   "desc": "Le gâteau au chocolat d'exception du pâtissier Yann Couvreur : un mélange de chocolat noir et au lait, une pointe de fleur de sel et une cuisson douce à 145 °C pour un cœur fondant.",
+   "ingredients": [
+    "200 g de chocolat noir",
+    "200 g de chocolat au lait",
+    "200 g de beurre (+ un peu pour le moule)",
+    "½ c. à café de fleur de sel",
+    "6 œufs (300 g)",
+    "190 g de sucre semoule",
+    "100 g de farine T55 (farine tout usage au Québec)",
+    "Cacao amer en poudre"
+   ],
+   "etapes": [
+    "Dans une casserole, fais fondre le beurre avec la fleur de sel.",
+    "Pendant ce temps, concasse les chocolats puis ajoute-les au beurre fondu. Laisse fondre en mélangeant régulièrement à la maryse, jusqu'à obtenir une préparation lisse et homogène.",
+    "Dans un cul-de-poule, fouette les œufs avec le sucre jusqu'à ce que le mélange blanchisse, puis incorpore la farine tamisée.",
+    "Ajoute la préparation au chocolat et mélange soigneusement.",
+    "Préchauffe le four à 145 °C (environ 290 °F).",
+    "Verse l'appareil dans un moule de 20 cm de diamètre, graissé et chemisé de papier sulfurisé.",
+    "Fais cuire 40 minutes.",
+    "Sors le gâteau du four et laisse-le refroidir complètement avant de saupoudrer le dessus de cacao amer."
+   ],
+   "astuces": [
+    "Ne coupe pas le gâteau tiède : en refroidissant, il se raffermit et prend sa texture fondante.",
+    "Laisse le chocolat fondu tiédir un peu avant de l'ajouter aux œufs pour qu'ils ne cuisent pas.",
+    "Saupoudre le cacao à travers une petite passoire pour un voile bien régulier."
+   ],
+   "conservation": [
+    "Se garde 3 à 4 jours sous cloche ou bien emballé, à température ambiante ou au frigo. Sors-le 30 min avant de le déguster s'il était au frais."
+   ],
+   "notes": "Recette de Yann Couvreur, partagée par France Inter et validée par François-Régis Gaudry (Instagram). Le temps de préparation (20 min) est estimé. Nutrition estimée avec un chocolat noir à environ 60-70 % de cacao, sans compter le cacao de finition.",
+   "nutri": {
+    "kcal": 655,
+    "P": 10,
+    "G": 57,
+    "L": 42,
+    "F": 3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "soupe-carotte-patate-douce",
+   "nom": "Soupe carotte, patate douce et coco",
+   "emoji": "🥕",
+   "cat": "Soupe",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 25,
+   "auteur": "owariboutique",
+   "tags": [
+    "Healthy",
+    "Végétarien",
+    "Réconfortant"
+   ],
+   "desc": "Une soupe veloutée et toute douce, carottes, patate douce et poireaux, relevée d'une pointe de gingembre et adoucie à la crème de coco. Présentée comme « ventre plat et anti-inflammatoire ».",
+   "ingredients": [
+    "## Légumes",
+    "3 carottes",
+    "1 patate douce",
+    "2 poireaux",
+    "1 oignon",
+    "Gingembre frais selon tes goûts (environ 2 à 3 cm)",
+    "## Pour la cuisson",
+    "1 c. à soupe d'huile d'olive",
+    "1 L d'eau ou de bouillon de légumes",
+    "20 cl de crème de coco",
+    "Sel et poivre"
+   ],
+   "etapes": [
+    "Épluche les carottes, la patate douce, l'oignon et le gingembre. Coupe les carottes et la patate douce en morceaux, émince l'oignon et râpe le gingembre.",
+    "Coupe la base et le haut trop vert des poireaux, fends-les en deux et rince-les bien sous l'eau pour enlever la terre, puis émince-les.",
+    "Dans une grande casserole, fais revenir l'oignon et les poireaux dans l'huile 5 min à feu moyen, jusqu'à ce qu'ils soient fondants.",
+    "Ajoute les carottes, la patate douce et le gingembre, puis couvre d'eau ou de bouillon.",
+    "Porte à ébullition et laisse mijoter environ 20 min, jusqu'à ce que les légumes soient bien tendres sous la pointe d'un couteau.",
+    "Ajoute la crème de coco (garde-en une cuillère pour la déco) et mixe jusqu'à obtenir un velouté bien lisse.",
+    "Goûte, sale, poivre et ajuste l'épaisseur avec un peu d'eau si besoin. Sers avec un filet de crème de coco et quelques herbes fraîches."
+   ],
+   "astuces": [
+    "Commence avec un petit morceau de gingembre : tu pourras toujours en râper un peu plus à la fin.",
+    "Mets moins de liquide au départ, c'est plus facile d'allonger une soupe trop épaisse que l'inverse.",
+    "Quelques graines de courge grillées ou de la coriandre fraîche sur le dessus, et c'est encore meilleur."
+   ],
+   "conservation": [
+    "3 jours au frigo dans une boîte hermétique.",
+    "Se congèle très bien (jusqu'à 3 mois) ; réchauffe à feu doux en remuant."
+   ],
+   "notes": "Recette d'Owari (Instagram @owariboutique). La capture ne donne que les ingrédients : la quantité de liquide, l'huile, les étapes et les temps sont mes hypothèses, sur une base classique de velouté. Les mentions « ventre plat » et « anti-inflammatoire » viennent du post, ce sont des arguments marketing plus que des effets démontrés : c'est surtout une soupe riche en légumes et en fibres. Nutrition estimée pour 4 portions, avec environ 200 g de carottes, 250 g de patate douce, 300 g de poireaux, une crème de coco à ~19 % de matières grasses et de l'eau (pas de bouillon).",
+   "nutri": {
+    "kcal": 245,
+    "P": 4,
+    "G": 23,
+    "L": 13,
+    "F": 6
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/soupe-carotte-patate-douce.jpg"
+  }
+ ]
 }
