@@ -1904,6 +1904,53 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "poelee-champignons-ail",
+   "nom": "Poêlée de champignons à l'ail",
+   "emoji": "🍄",
+   "cat": "Accompagnement",
+   "diff": "Facile",
+   "portions": 2,
+   "actif": 10,
+   "cuisson": 15,
+   "auteur": "margaukitchen",
+   "tags": [
+    "Rapide",
+    "Végétarien",
+    "Champignons",
+    "Poêlée"
+   ],
+   "desc": "Des champignons bien dorés, relevés à l'ail, au paprika fumé et au persil. Une poêlée toute simple qu'on a envie de finir directement dans la poêle.",
+   "ingredients": [
+    "500 g de champignons de Paris (blancs ou bruns)",
+    "1 belle noix de beurre (environ 20 g)",
+    "1,5 c. à café d'ail haché",
+    "1 c. à café de paprika fumé",
+    "1 petite poignée de persil frais haché",
+    "Sel",
+    "Poivre"
+   ],
+   "etapes": [
+    "Nettoie les champignons avec un linge ou un essuie-tout humide (évite de les laisser tremper), puis coupe-les en deux ou en quatre selon leur taille.",
+    "Mets-les dans une grande poêle bien chaude, sans matière grasse, à feu vif. Laisse-les rendre leur eau et remue de temps en temps jusqu'à ce que l'eau soit complètement évaporée et qu'ils commencent à dorer (8 à 10 minutes).",
+    "Baisse à feu moyen. Ajoute le beurre, l'ail, le paprika fumé, le persil, du sel et du poivre.",
+    "Mélange et laisse cuire encore 3 à 5 minutes, jusqu'à ce que l'ail soit parfumé sans brûler. C'est prêt !"
+   ],
+   "astuces": "Ne surcharge pas la poêle : si elle est trop petite, fais deux tournées, sinon les champignons bouillent au lieu de dorer. Sale seulement à la fin, une fois l'eau évaporée. Pour une version plus gourmande, ajoute un trait de crème en fin de cuisson.",
+   "conservation": "2 à 3 jours au frigo dans une boîte hermétique. Réchauffe à la poêle quelques minutes pour retrouver un peu de croustillant.",
+   "notes": "Parfait avec une viande grillée, sur une tartine, dans une omelette ou avec des pâtes. La recette d'origine dit « 1,5 CAC ail » sans préciser : j'ai supposé de l'ail haché (environ 2 gousses). Avec de l'ail en poudre, mets plutôt 1/2 c. à café.",
+   "nutri": {
+    "kcal": 135,
+    "P": 8,
+    "G": 7,
+    "L": 9,
+    "F": 3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/poelee-champignons-ail.jpg"
   }
  ]
 }
