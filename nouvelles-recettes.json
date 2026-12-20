@@ -1190,6 +1190,84 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "bowl-saumon-riz-croustillant",
+   "nom": "Bowl saumon et riz croustillant",
+   "emoji": "🍣",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 5,
+   "actif": 20,
+   "cuisson": 23,
+   "auteur": "nutritionfromkay (Instagram)",
+   "tags": [
+    "Poisson",
+    "Healthy",
+    "Riche en protéines",
+    "Air fryer",
+    "Meal prep"
+   ],
+   "desc": "Un bowl frais et gourmand : du riz doré et croustillant relevé à l'huile de sésame et au chili crunch, des bouchées de saumon épicées cuites à l'air fryer, du concombre, de l'avocat et des edamames, le tout enrobé d'une sauce mayo-sriracha. Parfait pour recycler un reste de riz et pour préparer ses lunchs de la semaine.",
+   "ingredients": [
+    "## Saumon",
+    "450 g de saumon de l'Atlantique sans la peau",
+    "2 c. à café de sel",
+    "1 c. à café de poivre",
+    "2 c. à café d'ail en poudre",
+    "2 c. à café d'oignon en poudre",
+    "1 c. à café de paprika",
+    "## Riz croustillant",
+    "480 g de riz blanc cuit et froid (3 tasses, soit environ 160 g de riz cru)",
+    "1 c. à soupe d'huile de sésame",
+    "1 c. à soupe de chili crunch",
+    "2 c. à soupe de sauce soja légère",
+    "## Sauce",
+    "60 ml de mayonnaise allégée (¼ tasse)",
+    "3 c. à soupe de sriracha",
+    "2 c. à café d'huile de sésame",
+    "2 c. à café de vinaigre de riz",
+    "1 c. à café de miel",
+    "½ c. à café de paprika",
+    "## Salade",
+    "2 concombres en tranches",
+    "2 avocats en cubes",
+    "150 g d'edamames écossés (1 tasse)",
+    "2 à 3 oignons verts émincés (¼ tasse), pour le dessus",
+    "Graines de sésame, pour le dessus"
+   ],
+   "etapes": [
+    "Mets le riz froid dans le panier de l'air fryer avec l'huile de sésame, le chili crunch et la sauce soja. Mélange pour bien enrober tous les grains.",
+    "Fais cuire à 195 °C pendant 10 à 15 min, en remuant de temps en temps, jusqu'à ce que le riz soit doré et croustillant. Réserve.",
+    "Coupe le saumon en gros cubes (environ 4 à 5 cm) et mets-les dans un saladier. Assaisonne avec le sel, le poivre, l'ail en poudre, l'oignon en poudre et le paprika, et mélange délicatement.",
+    "Fais cuire le saumon à l'air fryer à 200 °C pendant 6 à 8 min.",
+    "Pendant ce temps, fouette tous les ingrédients de la sauce ensemble.",
+    "Dans un grand saladier, réunis le concombre, l'avocat, les edamames, les bouchées de saumon et la sauce. Mélange jusqu'à ce que tout soit bien enrobé.",
+    "Sers sur le riz croustillant et parsème de graines de sésame et d'oignons verts."
+   ],
+   "astuces": [
+    "Le riz doit être froid, idéalement cuit la veille : plus sec, il devient bien croustillant au lieu de coller.",
+    "Pas d'air fryer ? Étale le riz sur une plaque couverte de papier cuisson et fais-le dorer au four à 220 °C pendant 20 à 25 min en remuant à mi-cuisson ; le saumon cuit en 10 à 12 min à 200 °C.",
+    "Le saumon est cuit quand il se détache en lamelles et reste juste nacré à cœur : ne prolonge pas trop, il sècherait.",
+    "2 c. à café de sel pour le saumon, c'est généreux (la sauce soja et la sriracha salent déjà) : tu peux commencer avec 1 c. à café.",
+    "Ajuste la sriracha selon ta tolérance au piquant, et coupe l'avocat au dernier moment pour qu'il ne noircisse pas."
+   ],
+   "conservation": [
+    "Pour des lunchs, garde chaque élément à part : riz et saumon 2 à 3 jours au frigo dans des boîtes hermétiques, sauce 4 à 5 jours dans un petit pot.",
+    "Réchauffe le riz quelques minutes à l'air fryer ou à la poêle pour qu'il redevienne croustillant ; le saumon se mange aussi froid.",
+    "Coupe l'avocat et le concombre le jour même, et n'assemble le bowl qu'au moment de manger."
+   ],
+   "notes": "Recette de nutritionfromkay, repérée sur Instagram. Quantités converties des mesures américaines : 16 oz ≈ 450 g de saumon, 3 tasses de riz cuit ≈ 480 g, 1 tasse d'edamames ≈ 150 g ; 385 °F ≈ 195 °C et 400 °F ≈ 200 °C. La recette indique 2 pouces pour les cubes de saumon (environ 5 cm). Les temps sont mes estimations (le riz et le saumon cuisent l'un après l'autre dans le même air fryer). L'autrice annonce 550 kcal et 25 g de protéines par portion ; mon estimation est un peu plus haute (≈ 595 kcal, 27 g) car je compte du saumon d'élevage, un avocat moyen de 150 g de chair et le chili crunch, assez gras. Les glucides incluent les fibres.",
+   "nutri": {
+    "kcal": 595,
+    "P": 27,
+    "G": 45,
+    "L": 33,
+    "F": 7
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
