@@ -712,6 +712,67 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "cheesecake-basque-marrons",
+   "nom": "Cheesecake basque à la crème de marrons",
+   "emoji": "🌰",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 10,
+   "actif": 15,
+   "cuisson": 40,
+   "auteur": "François-Régis Gaudry",
+   "tags": [
+    "Gourmand",
+    "Hiver",
+    "À partager"
+   ],
+   "desc": "Le cheesecake basque, sans fond de pâte, avec son dessus caramélisé presque brûlé et son cœur ultra crémeux, version douceur d'hiver à la crème de marrons.",
+   "ingredients": [
+    "400 g de cream cheese (type Philadelphia)",
+    "400 g de mascarpone",
+    "300 g de crème de marrons",
+    "150 g de sucre",
+    "5 œufs",
+    "30 cl de crème liquide entière (crème fleurette)",
+    "25 g de fécule de maïs",
+    "## Pour le moule",
+    "Un peu de beurre",
+    "Papier sulfurisé"
+   ],
+   "etapes": [
+    "Préchauffe le four à 220 °C (425 °F) en chaleur tournante.",
+    "Dans la cuve d'un batteur, mets le cream cheese, le sucre, le mascarpone et la crème de marrons. Mélange à vitesse moyenne jusqu'à ce que ce soit bien homogène.",
+    "Ajoute les œufs un par un, en laissant tourner le batteur, toujours à vitesse moyenne.",
+    "Incorpore la fécule et mélange de nouveau. Verse ensuite la crème en filet et augmente la vitesse pour homogénéiser. C'est normal que l'appareil soit liquide.",
+    "Beurre un moule rond de 24 cm, puis chemise-le de papier sulfurisé : le papier doit dépasser tout autour et coller aux parois grâce au beurre. Verse la préparation.",
+    "Donne un coup sec avec le moule sur le plan de travail pour chasser les bulles d'air.",
+    "Enfourne 40 min : le dessus doit bien brunir mais le centre doit rester très crémeux (il tremblote encore quand tu bouges le moule).",
+    "Laisse refroidir complètement à température ambiante, puis réserve au moins 4 h au frigo, idéalement toute une nuit. Démoule juste avant de servir."
+   ],
+   "astuces": [
+    "Sors le cream cheese, le mascarpone et les œufs 30 min à l'avance : à température ambiante, ils se mélangent sans grumeaux.",
+    "Au Québec, la crème fleurette correspond à la crème 35 % (à cuisson ou à fouetter). Pour la crème de marrons, cherche la Clément Faugier en épicerie fine.",
+    "Ne t'inquiète pas s'il gonfle beaucoup au four puis retombe en refroidissant : c'est le principe du cheesecake basque.",
+    "Froissé en boule puis déplié, le papier sulfurisé épouse beaucoup mieux le moule.",
+    "Pour des parts bien nettes, coupe-le avec un couteau trempé dans l'eau chaude et essuyé entre chaque part."
+   ],
+   "conservation": [
+    "4 jours au frigo, filmé ou dans une boîte hermétique.",
+    "Se congèle en parts, bien emballées, jusqu'à 1 mois ; décongèle une nuit au frigo."
+   ],
+   "notes": "Recette partagée par François-Régis Gaudry (le nom était en partie caché sur ma capture). Le préchauffage, la conversion en °F et les astuces sont mes ajouts. Nutrition estimée par part (1/10) avec un cream cheese entier, une crème à 30-35 % et une crème de marrons sucrée du commerce (~270 kcal/100 g). C'est un dessert riche : en 12 parts, compte environ 450 kcal.",
+   "nutri": {
+    "kcal": 540,
+    "P": 8,
+    "G": 39,
+    "L": 39,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
