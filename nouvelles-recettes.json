@@ -368,6 +368,62 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/soupe-carotte-patate-douce.jpg"
+  },
+  {
+   "id": "cake-yaourt-souffle",
+   "nom": "Cake au yaourt soufflé",
+   "emoji": "🍰",
+   "cat": "Dessert",
+   "diff": "Moyenne",
+   "portions": 8,
+   "actif": 20,
+   "cuisson": 55,
+   "auteur": "bake_choice",
+   "tags": [
+    "Goûter",
+    "Léger"
+   ],
+   "desc": "Un cake au yaourt tout léger, presque comme un cheesecake japonais : les blancs montés en meringue et la cuisson douce au bain-marie lui donnent une mie fondante et aérienne, avec une jolie fente sur le dessus.",
+   "ingredients": [
+    "## Pâte",
+    "3 œufs",
+    "240 g de yaourt nature (1 tasse)",
+    "85 g de farine (2/3 tasse)",
+    "16 g de fécule de maïs (2 c. à soupe)",
+    "## Meringue",
+    "40 g de sucre (1/5 tasse)"
+   ],
+   "etapes": [
+    "Préchauffe le four à 145 °C (290 °F). Chemise un moule à cake de papier cuisson et fais chauffer de l'eau pour le bain-marie.",
+    "Sépare les blancs des jaunes. Fouette le yaourt avec les jaunes jusqu'à obtenir un mélange bien lisse.",
+    "Tamise la farine et la fécule au-dessus du bol et mélange juste ce qu'il faut pour une pâte lisse, sans grumeaux.",
+    "Monte les blancs en neige en ajoutant le sucre petit à petit, jusqu'à obtenir une meringue ferme qui fait des becs.",
+    "Incorpore la moitié de la meringue à la pâte pour la détendre, puis ajoute le reste délicatement à la maryse, en soulevant la pâte, jusqu'à ce que tout soit homogène.",
+    "Verse la pâte dans le moule et pose-le dans un plat plus grand rempli d'eau chaude (bain-marie).",
+    "Enfourne pour 55 min. À mi-cuisson, entaille le dessus du cake sur la longueur avec un couteau pour qu'il se fende joliment.",
+    "Laisse tiédir avant de démouler : il retombe un peu, c'est normal."
+   ],
+   "astuces": [
+    "Des blancs à température ambiante et un bol bien propre (sans trace de jaune ni de gras) montent beaucoup mieux.",
+    "N'ouvre pas le four pendant la première moitié de cuisson, sinon le cake risque de retomber.",
+    "Un yaourt nature entier donne une mie plus fondante qu'un 0 %. Tu peux ajouter un zeste de citron ou un peu de vanille dans la pâte.",
+    "Le sucre est très léger : si tu le préfères plus sucré, monte jusqu'à 60 g."
+   ],
+   "conservation": [
+    "2 à 3 jours au frigo, bien emballé dans du film alimentaire.",
+    "Il est encore meilleur le lendemain, sorti 15 min avant de le déguster."
+   ],
+   "notes": "Recette de @bake_choice (Instagram), traduite de l'anglais. Conversions faites par moi : 1 tasse = 240 ml, donc environ 240 g de yaourt, 85 g de farine, 40 g de sucre et 16 g de fécule ; 290 °F = 145 °C. Le temps de préparation, les portions et l'étape de démoulage sont mes hypothèses. Nutrition estimée pour 8 tranches, avec des œufs de 50 g et un yaourt nature entier (~3 % de matières grasses).",
+   "nutri": {
+    "kcal": 110,
+    "P": 4.5,
+    "G": 16,
+    "L": 3,
+    "F": 0.3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
