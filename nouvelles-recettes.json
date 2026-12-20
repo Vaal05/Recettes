@@ -2241,6 +2241,297 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "marinade-bbq-marocaine",
+   "nom": "Poulet mariné à la marocaine",
+   "emoji": "🫒",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 15,
+   "auteur": "don_sido_",
+   "tags": [
+    "BBQ",
+    "Marinade",
+    "Été"
+   ],
+   "desc": "Oignon, persil, coriandre, curcuma, gingembre et safran : une marinade parfumée et dorée qui sent bon les grillades d'été.",
+   "ingredients": [
+    "600 g de filets de poulet (ou une autre viande de ton choix)",
+    "## Marinade",
+    "1 oignon",
+    "1/4 de botte de persil",
+    "1/4 de botte de coriandre",
+    "1 c. à café de sel",
+    "1/2 c. à café de poivre",
+    "1/2 c. à café de curcuma",
+    "1/2 c. à café de gingembre moulu",
+    "1 dose de safran (le « cube safran » de la recette, voir notes)",
+    "2 c. à soupe d'huile d'olive"
+   ],
+   "etapes": [
+    "Râpe ou mixe finement l'oignon, et hache le persil et la coriandre.",
+    "Dans un saladier, mélange l'oignon, les herbes, le sel, le poivre, le curcuma, le gingembre, le safran et l'huile d'olive.",
+    "Coupe le poulet en morceaux ou laisse les filets entiers, ajoute-le et masse bien pour l'enrober.",
+    "Couvre et laisse mariner au frigo au moins 2 h, idéalement toute une nuit.",
+    "Sors le poulet du frigo 15-20 min avant la cuisson. Égoutte-le légèrement pour qu'il dore au lieu de bouillir.",
+    "Fais cuire au barbecue (ou au grill / à la poêle-gril) sur feu moyen-vif, 6 à 8 min par face, jusqu'à ce qu'il soit bien doré et cuit à cœur (74 °C / 165 °F).",
+    "Laisse reposer 5 min avant de trancher, pour qu'il reste juteux."
+   ],
+   "astuces": [
+    "Mixer l'oignon libère son jus : la marinade pénètre mieux et le poulet reste tendre.",
+    "Délicieux avec une semoule, des légumes grillés ou dans un pain avec une sauce yaourt.",
+    "Coupe le poulet en cubes pour en faire des brochettes : la cuisson passe à 10-12 min en les retournant souvent (pense à tremper les piques en bois 30 min dans l'eau)."
+   ],
+   "conservation": [
+    "Poulet mariné cru : jusqu'à 24 h au frigo dans une boîte fermée ou un sac, ou jusqu'à 3 mois au congélateur (décongèle une nuit au frigo).",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @don_sido_ (Instagram, « 5 marinades pour poulet spéciale BBQ »). Temps de marinade et de cuisson, conservation et astuces sont mes ajouts. La recette indique « 1 càc sel, poivre, curcuma, gingembre moulu » : j'ai compris 1 c. à café de sel et 1/2 c. à café de chacune des épices (hypothèse, ajuste à ton goût). Le « cube safran » est probablement une dose de safran ou de colorant safrané vendue en cube, comme on en trouve dans les épiceries marocaines : une pincée de pistils de safran infusés dans 1 c. à soupe d'eau chaude fait l'affaire. Nutrition estimée par portion (150 g de filet de poulet cru) en comptant toute la marinade, sans accompagnement.",
+   "nutri": {
+    "kcal": 240,
+    "P": 36,
+    "G": 3,
+    "L": 10,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "marinade-bbq-miel",
+   "nom": "Poulet mariné BBQ au miel",
+   "emoji": "🔥",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 15,
+   "auteur": "don_sido_",
+   "tags": [
+    "BBQ",
+    "Marinade",
+    "Été",
+    "Sucré-salé"
+   ],
+   "desc": "Sauce barbecue fumée, miel, citron et paprika : la marinade sucrée-fumée qui caramélise sur la grille.",
+   "ingredients": [
+    "600 g de filets de poulet (ou une autre viande de ton choix)",
+    "## Marinade",
+    "4 c. à soupe de sauce barbecue fumée",
+    "Le jus d'1/2 citron",
+    "1 pincée de sel",
+    "1/2 c. à café de poivre",
+    "1/2 c. à café de paprika",
+    "1 c. à soupe de miel"
+   ],
+   "etapes": [
+    "Dans un saladier, mélange la sauce barbecue, le jus de citron, le sel, le poivre, le paprika et le miel.",
+    "Ajoute le poulet et enrobe-le bien. Garde 1 à 2 c. à soupe de marinade de côté (avant d'y mettre le poulet) pour badigeonner en fin de cuisson.",
+    "Couvre et laisse mariner au frigo au moins 1 h, idéalement 4 h.",
+    "Sors le poulet du frigo 15-20 min avant la cuisson. Égoutte-le légèrement pour qu'il dore au lieu de bouillir.",
+    "Fais cuire au barbecue (ou au grill / à la poêle-gril) sur feu moyen-vif, 6 à 8 min par face, jusqu'à ce qu'il soit bien doré et cuit à cœur (74 °C / 165 °F).",
+    "Laisse reposer 5 min avant de trancher, pour qu'il reste juteux."
+   ],
+   "astuces": [
+    "Le miel et la sauce barbecue brûlent vite : cuis sur feu moyen plutôt que très vif, et retourne souvent.",
+    "Badigeonne avec la marinade mise de côté pendant les 2 dernières minutes pour un effet laqué. Ne réutilise jamais la marinade qui a touché le poulet cru sans la faire bouillir.",
+    "Coupe le poulet en cubes pour en faire des brochettes : la cuisson passe à 10-12 min en les retournant souvent (pense à tremper les piques en bois 30 min dans l'eau)."
+   ],
+   "conservation": [
+    "Poulet mariné cru : jusqu'à 24 h au frigo dans une boîte fermée ou un sac, ou jusqu'à 3 mois au congélateur (décongèle une nuit au frigo).",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @don_sido_ (Instagram, « 5 marinades pour poulet spéciale BBQ »). Temps de marinade et de cuisson, conservation et astuces sont mes ajouts. La recette dit « 1/2 jus de citron » : j'ai compris le jus d'un demi-citron. Nutrition estimée par portion (150 g de filet de poulet cru) en comptant toute la marinade, sans accompagnement, avec une sauce barbecue du commerce (environ 30 g de glucides pour 4 c. à soupe) ; la teneur en sucre varie selon les marques.",
+   "nutri": {
+    "kcal": 215,
+    "P": 35,
+    "G": 11,
+    "L": 3,
+    "F": 0
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "marinade-bbq-shawarma",
+   "nom": "Poulet mariné façon shawarma",
+   "emoji": "🌯",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 15,
+   "auteur": "don_sido_",
+   "tags": [
+    "BBQ",
+    "Marinade",
+    "Été",
+    "Épicé"
+   ],
+   "desc": "Yaourt grec, ail, citron, cumin, curcuma et paprika : une marinade crémeuse et épicée qui rend le poulet super tendre, à glisser dans un pain pita.",
+   "ingredients": [
+    "600 g de filets de poulet (ou une autre viande de ton choix)",
+    "## Marinade",
+    "1 pot de yaourt grec (environ 150 g)",
+    "3 gousses d'ail écrasées",
+    "Le jus d'1/2 citron",
+    "1 c. à café de sel",
+    "1/2 c. à café de poivre",
+    "1 c. à café de curcuma",
+    "1 c. à café de paprika",
+    "1 c. à café de cumin",
+    "1 c. à soupe d'huile d'olive"
+   ],
+   "etapes": [
+    "Dans un saladier, mélange le yaourt, l'ail, le jus de citron, le sel, les épices et l'huile d'olive.",
+    "Coupe le poulet en lanières ou laisse les filets entiers, ajoute-le et masse bien pour l'enrober.",
+    "Couvre et laisse mariner au frigo au moins 2 h, idéalement toute une nuit (pas plus de 24 h, sinon l'acidité rend la chair farineuse).",
+    "Sors le poulet du frigo 15-20 min avant la cuisson. Égoutte-le légèrement pour qu'il dore au lieu de bouillir.",
+    "Fais cuire au barbecue (ou au grill / à la poêle-gril) sur feu moyen-vif, 6 à 8 min par face, jusqu'à ce qu'il soit bien doré et cuit à cœur (74 °C / 165 °F).",
+    "Laisse reposer 5 min avant de trancher, pour qu'il reste juteux."
+   ],
+   "astuces": [
+    "Une fois cuit, émince le poulet finement et sers-le dans un pain pita avec tomates, oignon rouge, salade et une sauce à l'ail ou tahini.",
+    "Le yaourt marque vite : huile un peu la grille pour qu'il n'accroche pas.",
+    "Coupe le poulet en cubes pour en faire des brochettes : la cuisson passe à 10-12 min en les retournant souvent (pense à tremper les piques en bois 30 min dans l'eau)."
+   ],
+   "conservation": [
+    "Poulet mariné cru : jusqu'à 24 h au frigo dans une boîte fermée ou un sac, ou jusqu'à 3 mois au congélateur (décongèle une nuit au frigo).",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @don_sido_ (Instagram, « 5 marinades pour poulet spéciale BBQ »). Temps de marinade et de cuisson, conservation et astuces sont mes ajouts. La recette ne précise pas les quantités de poivre, curcuma, paprika et cumin : j'ai mis 1 c. à café de chaque épice (1/2 pour le poivre), c'est une hypothèse à ajuster. « 1 yaourt grecque » compté comme un pot d'environ 150 g. Nutrition estimée par portion (150 g de filet de poulet cru) en comptant toute la marinade, sans accompagnement, avec un yaourt grec entier (environ 10 % de matières grasses).",
+   "nutri": {
+    "kcal": 245,
+    "P": 37,
+    "G": 2,
+    "L": 10,
+    "F": 0
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "marinade-bbq-africaine",
+   "nom": "Poulet mariné à l'africaine",
+   "emoji": "🌿",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 15,
+   "auteur": "don_sido_",
+   "tags": [
+    "BBQ",
+    "Marinade",
+    "Été"
+   ],
+   "desc": "Yaourt grec, persil, oignon, ail, poivron rouge et moutarde mixés ensemble : une marinade verte et fraîche, pleine de saveurs.",
+   "ingredients": [
+    "600 g de filets de poulet (ou une autre viande de ton choix)",
+    "## Marinade",
+    "1 pot de yaourt grec (environ 150 g)",
+    "1/2 botte de persil",
+    "1/2 oignon",
+    "4 gousses d'ail",
+    "1 poivron rouge",
+    "1 c. à café de moutarde",
+    "1 c. à café de sel",
+    "1/2 c. à café de poivre",
+    "Le jus d'1/2 citron"
+   ],
+   "etapes": [
+    "Épépine le poivron et coupe-le en morceaux, comme l'oignon. Épluche l'ail.",
+    "Mixe le persil, l'oignon, l'ail et le poivron jusqu'à obtenir une purée assez fine.",
+    "Mélange cette purée avec le yaourt, la moutarde, le sel, le poivre et le jus de citron.",
+    "Ajoute le poulet, enrobe-le bien, couvre et laisse mariner au frigo au moins 2 h, idéalement toute une nuit (pas plus de 24 h).",
+    "Sors le poulet du frigo 15-20 min avant la cuisson. Égoutte-le légèrement pour qu'il dore au lieu de bouillir.",
+    "Fais cuire au barbecue (ou au grill / à la poêle-gril) sur feu moyen-vif, 6 à 8 min par face, jusqu'à ce qu'il soit bien doré et cuit à cœur (74 °C / 165 °F).",
+    "Laisse reposer 5 min avant de trancher, pour qu'il reste juteux."
+   ],
+   "astuces": [
+    "Retire l'excédent de marinade avant la cuisson : les morceaux de légumes brûlent vite sur la grille.",
+    "Tu peux faire chauffer le reste de marinade (bien bouillie quelques minutes) pour en faire une sauce d'accompagnement.",
+    "Coupe le poulet en cubes pour en faire des brochettes : la cuisson passe à 10-12 min en les retournant souvent (pense à tremper les piques en bois 30 min dans l'eau)."
+   ],
+   "conservation": [
+    "Poulet mariné cru : jusqu'à 24 h au frigo dans une boîte fermée ou un sac, ou jusqu'à 3 mois au congélateur (décongèle une nuit au frigo).",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @don_sido_ (Instagram, « 5 marinades pour poulet spéciale BBQ »). Temps de marinade et de cuisson, conservation et astuces sont mes ajouts. La recette ne précise pas la quantité de poivre : j'ai mis 1/2 c. à café (hypothèse). Elle ne dit pas non plus s'il faut mixer les légumes ; je le propose parce que c'est la façon la plus logique de faire tenir oignon, persil et poivron sur le poulet. « 1 yaourt grecque » compté comme un pot d'environ 150 g. Nutrition estimée par portion (150 g de filet de poulet cru) en comptant toute la marinade, sans accompagnement, avec un yaourt grec entier.",
+   "nutri": {
+    "kcal": 235,
+    "P": 37,
+    "G": 5,
+    "L": 6,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "marinade-bbq-teriyaki",
+   "nom": "Poulet mariné asiatique teriyaki",
+   "emoji": "🥢",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 15,
+   "auteur": "don_sido_",
+   "tags": [
+    "BBQ",
+    "Marinade",
+    "Été",
+    "Sucré-salé"
+   ],
+   "desc": "Sauce soja, teriyaki, miel, ail, gingembre et huile de sésame : la marinade sucrée-salée qui laque le poulet sur le barbecue.",
+   "ingredients": [
+    "600 g de filets de poulet (ou une autre viande de ton choix)",
+    "## Marinade",
+    "4 c. à soupe de sauce soja salée",
+    "2 c. à soupe de sauce teriyaki",
+    "1 c. à soupe de miel",
+    "3 gousses d'ail écrasées",
+    "20 g de gingembre frais râpé",
+    "1 oignon vert (cébette) émincé",
+    "1/2 c. à café d'huile de sésame"
+   ],
+   "etapes": [
+    "Dans un saladier, mélange la sauce soja, la sauce teriyaki, le miel, l'ail, le gingembre, l'oignon vert et l'huile de sésame.",
+    "Ajoute le poulet et enrobe-le bien.",
+    "Couvre et laisse mariner au frigo au moins 1 h, idéalement 4 h (évite de dépasser 12 h, le soja rend la viande très salée).",
+    "Sors le poulet du frigo 15-20 min avant la cuisson. Égoutte-le légèrement pour qu'il dore au lieu de bouillir.",
+    "Fais cuire au barbecue (ou au grill / à la poêle-gril) sur feu moyen-vif, 6 à 8 min par face, jusqu'à ce qu'il soit bien doré et cuit à cœur (74 °C / 165 °F).",
+    "Laisse reposer 5 min avant de trancher, pour qu'il reste juteux."
+   ],
+   "astuces": [
+    "Garde un peu d'oignon vert et ajoute des graines de sésame au moment de servir.",
+    "Comme pour la marinade au miel, cuis sur feu moyen : le sucre caramélise vite.",
+    "Parfait avec un riz blanc et des légumes sautés.",
+    "Coupe le poulet en cubes pour en faire des brochettes : la cuisson passe à 10-12 min en les retournant souvent (pense à tremper les piques en bois 30 min dans l'eau)."
+   ],
+   "conservation": [
+    "Poulet mariné cru : jusqu'à 24 h au frigo dans une boîte fermée ou un sac, ou jusqu'à 3 mois au congélateur (décongèle une nuit au frigo).",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @don_sido_ (Instagram, « 5 marinades pour poulet spéciale BBQ »). Temps de marinade et de cuisson, conservation et astuces sont mes ajouts. « Soja salé » compris comme une sauce soja classique (pas sucrée). Cette marinade est assez salée : pas besoin d'ajouter de sel. Nutrition estimée par portion (150 g de filet de poulet cru) en comptant toute la marinade, sans accompagnement ; compte environ 1,5 g de sodium par portion.",
+   "nutri": {
+    "kcal": 210,
+    "P": 37,
+    "G": 7,
+    "L": 3,
+    "F": 0
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
