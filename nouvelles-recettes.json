@@ -2130,6 +2130,58 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "cookies-facon-levain",
+   "nom": "Cookies épais façon Levain Bakery",
+   "emoji": "🍪",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 10,
+   "actif": 20,
+   "cuisson": 12,
+   "auteur": "lacucinadilivia",
+   "tags": [
+    "Cookies",
+    "Chocolat",
+    "New York",
+    "Air fryer",
+    "À préparer la veille"
+   ],
+   "desc": "Les fameux gros cookies new-yorkais : épais, dorés et croustillants dehors, presque fondants à cœur, avec de beaux morceaux de chocolat. Le secret, c'est une pâte bien froide, façonnée en hauteur.",
+   "ingredients": [
+    "225 g de beurre froid coupé en cubes",
+    "200 g de vergeoise (ou cassonade foncée)",
+    "20 g de cassonade",
+    "2 œufs",
+    "365 g de farine",
+    "3 g de levure chimique",
+    "3 g de sel",
+    "250 g de pépites et chunks de chocolat"
+   ],
+   "etapes": [
+    "Dans un bol, bats le beurre froid avec la vergeoise et la cassonade jusqu'à obtenir un mélange crémeux, presque mousseux.",
+    "Ajoute les œufs un à un, en battant bien entre chaque ajout.",
+    "Ajoute la farine, la levure chimique et le sel, et mélange jusqu'à obtenir une pâte homogène. Elle doit être un peu molle, presque collante : n'ajoute pas de farine.",
+    "Incorpore les pépites et chunks de chocolat.",
+    "Laisse reposer la pâte au frigo 3 h, ou idéalement toute une nuit.",
+    "Forme des boules de 115 g et façonne-les en hauteur plutôt qu'en largeur. Place-les 1 h au congélateur.",
+    "Fais cuire au air fryer à 180 °C pendant 9 min, ou 10 à 12 min dans un four préchauffé à 180 °C.",
+    "Laisse refroidir les cookies 30 min à température ambiante avant de les déguster : ils finissent de prendre en refroidissant."
+   ],
+   "astuces": "Pour qu'ils gardent une belle forme haute, cuis-les dans des cercles à mini-entremets de 9 cm. Ne les laisse pas trop cuire : le centre doit encore paraître un peu tendre à la sortie. Au Québec, la vergeoise est rare : la cassonade foncée la remplace très bien. Version Thermomix : beurre et sucres 3 min vitesse 3, puis les œufs un à un (1 bonne minute vitesse 4 entre chaque), puis le reste des ingrédients 40 s vitesse 4 ; la suite ne change pas.",
+   "conservation": "Se gardent 3 à 4 jours dans une boîte hermétique. Les boules de pâte crue se congèlent très bien (environ 2 mois) : fais-les cuire directement sorties du congélateur, en ajoutant 1 à 2 min.",
+   "notes": "Recette trouvée sur Instagram (lacucinadilivia). Avec ces quantités, on obtient environ 10 boules de 115 g. Le temps actif est estimé ; il ne compte ni le repos au frigo (3 h à une nuit) ni le passage au congélateur (1 h). Nutrition estimée pour 1 cookie sur 10, en comptant un chocolat noir autour de 55 % de cacao. La capture ne montre pas les cookies, donc pas de photo de couverture : tu pourras ajouter la tienne.",
+   "nutri": {
+    "kcal": 530,
+    "P": 6,
+    "G": 63,
+    "L": 28,
+    "F": 2.7
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
