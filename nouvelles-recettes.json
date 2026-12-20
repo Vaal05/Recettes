@@ -1108,6 +1108,88 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/bowls-gyros-poulet.jpg"
+  },
+  {
+   "id": "rolls-poulet-ail-parmesan",
+   "nom": "Rolls croustillants au poulet, ail et parmesan",
+   "emoji": "🌯",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 5,
+   "actif": 35,
+   "cuisson": 30,
+   "auteur": "iramsfoodstory (Instagram)",
+   "tags": [
+    "Poulet",
+    "Fromage",
+    "Comfort food",
+    "À partager"
+   ],
+   "desc": "Des petites tortillas roulées autour d'un poulet épicé, d'une sauce crémeuse à l'ail et au parmesan et de mozzarella fondante, dorées à la poêle jusqu'à être bien croustillantes. On les trempe dans le reste de sauce : un vrai plat réconfort, parfait pour un souper gourmand ou une soirée entre amis.",
+   "ingredients": [
+    "## Poulet",
+    "900 g de blancs de poulet coupés en petits morceaux",
+    "Sel",
+    "1 c. à café de poivre noir",
+    "1 c. à soupe d'ail en poudre",
+    "1 c. à café d'oignon en poudre",
+    "2 c. à café de paprika",
+    "½ c. à café de cumin moulu",
+    "1 c. à soupe de jus de citron",
+    "1 c. à soupe d'huile (pour la marinade)",
+    "1 petit oignon jaune en dés",
+    "1 poivron rouge en dés",
+    "2 c. à soupe d'huile (pour la cuisson)",
+    "## Sauce ail et parmesan",
+    "1 c. à soupe de beurre",
+    "1 c. à soupe d'ail haché",
+    "355 ml de crème à fouetter 35 % (1 ½ tasse)",
+    "1 c. à soupe de fromage à la crème",
+    "Sel",
+    "½ c. à café de poivre noir",
+    "1 c. à café d'ail en poudre",
+    "1 c. à café de flocons de piment",
+    "90 g de parmesan fraîchement râpé (1 tasse)",
+    "1 c. à café de persil finement haché",
+    "## Montage",
+    "9 à 10 petites tortillas de blé",
+    "110 g de mozzarella râpée (1 tasse)",
+    "Huile pour la poêle",
+    "Persil frais et parmesan, pour servir"
+   ],
+   "etapes": [
+    "Assaisonne le poulet avec le sel, le poivre, l'ail en poudre, l'oignon en poudre, le paprika, le cumin, le jus de citron et 1 c. à soupe d'huile. Mélange bien.",
+    "Fais chauffer 2 c. à soupe d'huile dans une poêle à feu moyen-vif. Fais cuire le poulet jusqu'à ce qu'il soit bien cuit et légèrement doré, puis ajoute l'oignon et le poivron et fais-les revenir 2 à 3 min pour les attendrir. Réserve.",
+    "Pour la sauce, fais fondre le beurre à feu moyen-doux. Ajoute l'ail haché et fais-le revenir 30 secondes. Ajoute la crème, le fromage à la crème, le sel, le poivre, l'ail en poudre et les flocons de piment. Fouette jusqu'à ce que ce soit lisse et laisse mijoter jusqu'à ce que la sauce épaississe légèrement.",
+    "Baisse le feu et incorpore le parmesan en remuant jusqu'à ce qu'il soit fondu et la sauce bien lisse. Coupe le feu et ajoute le persil.",
+    "Mets la moitié de la sauce de côté pour tremper les rolls, et mélange l'autre moitié avec le poulet. Laisse tiédir un peu.",
+    "Dépose quelques cuillerées de garniture sur chaque tortilla et parsème de mozzarella. Replie les côtés puis roule bien serré.",
+    "Huile légèrement une poêle à feu moyen à moyen-doux. Pose les rolls côté soudure en dessous et fais-les dorer en les retournant jusqu'à ce qu'ils soient croustillants de tous les côtés. Rajoute un peu d'huile si besoin.",
+    "Parsème de persil frais et de parmesan, et sers tout de suite avec la sauce mise de côté."
+   ],
+   "astuces": [
+    "Garde un feu modéré pour dorer les rolls : à feu trop vif, la tortilla brunit avant que le fromage ait le temps de fondre.",
+    "Commence toujours par le côté soudure : il se scelle en cuisant et le roll ne s'ouvre plus.",
+    "Laisse tiédir la garniture avant de rouler : trop chaude, elle ramollit la tortilla qui risque de se déchirer.",
+    "Si tu préfères plus doux, divise les flocons de piment par deux.",
+    "Les hauts de cuisse désossés marchent aussi très bien et restent plus moelleux que le blanc."
+   ],
+   "conservation": [
+    "Les rolls sont bien meilleurs tout juste dorés. Les restes se gardent 2 à 3 jours au frigo dans une boîte hermétique.",
+    "Réchauffe-les à la poêle à feu doux ou au four à 180 °C pendant une dizaine de minutes pour qu'ils redeviennent croustillants (évite le micro-ondes, qui les ramollit).",
+    "La sauce se garde à part 3 jours au frigo ; réchauffe-la doucement avec une cuillère de lait si elle a épaissi."
+   ],
+   "notes": "Recette d'iramsfoodstory, repérée sur Instagram. Quantités converties des mesures américaines : 2 lb ≈ 900 g de poulet, 1 ½ tasse ≈ 355 ml de crème, 1 tasse de parmesan râpé ≈ 90 g et 1 tasse de mozzarella râpée ≈ 110 g (les volumes de fromage râpé varient beaucoup). La publication ne donnait ni nombre de portions ni temps : 5 portions de 2 rolls et les temps sont mes estimations. Nutrition estimée par portion (2 rolls) en comptant toute la sauce, de la crème 35 %, des tortillas de 15 cm (~30 g) et environ 2 c. à soupe d'huile absorbées à la poêle : c'est une recette riche, l'estimation est plutôt haute si tu ne manges pas toute la sauce.",
+   "nutri": {
+    "kcal": 940,
+    "P": 60,
+    "G": 37,
+    "L": 61,
+    "F": 3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
