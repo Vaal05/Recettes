@@ -1736,6 +1736,57 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "brownies-fondants",
+   "nom": "Brownies fondants",
+   "emoji": "🍫",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 12,
+   "actif": 15,
+   "cuisson": 25,
+   "auteur": "salut_cheffe",
+   "tags": [
+    "Chocolat",
+    "Goûter",
+    "Réconfortant",
+    "Facile",
+    "À partager"
+   ],
+   "desc": "Des brownies moelleux au centre avec une fine croûte craquante sur le dessus. Une recette simple et généreuse, parfaite pour le goûter ou une grosse envie de chocolat.",
+   "ingredients": [
+    "150 g de beurre",
+    "200 g de chocolat noir pâtissier (dessert)",
+    "150 g de sucre",
+    "1 sachet de sucre vanillé (environ 7,5 g)",
+    "2 œufs",
+    "1 c. à soupe d'huile neutre",
+    "150 g de farine"
+   ],
+   "etapes": [
+    "Préchauffe le four à 180 °C en chaleur tournante. Chemise de papier cuisson un moule d'environ 25 x 20 cm.",
+    "Fais fondre le beurre et le chocolat coupé en morceaux au bain-marie (ou au micro-ondes par tranches de 30 secondes), en remuant jusqu'à obtenir un mélange lisse. Laisse tiédir quelques minutes.",
+    "Dans un saladier, fouette les œufs avec le sucre et le sucre vanillé pendant 1 à 2 minutes, jusqu'à ce que le mélange soit un peu mousseux : c'est ce qui donne la fine croûte sur le dessus.",
+    "Ajoute l'huile, puis verse le chocolat fondu et mélange bien.",
+    "Incorpore la farine à la spatule, juste assez pour qu'il n'y ait plus de traces blanches.",
+    "Verse la pâte dans le moule et lisse le dessus.",
+    "Enfourne 25 minutes. Le centre doit encore être légèrement tremblotant à la sortie du four.",
+    "Laisse refroidir complètement dans le moule avant de démouler et de découper en 12 parts."
+   ],
+   "astuces": "Ne le surcuis pas si tu le veux bien fondant au centre : une lame plantée au milieu doit ressortir avec quelques miettes humides. Pour des parts bien nettes, découpe-le une fois froid, voire après un passage au frigo, avec un couteau passé sous l'eau chaude.",
+   "conservation": "3 à 4 jours à température ambiante dans une boîte hermétique, ou 1 semaine au réfrigérateur (sors-le un peu avant pour qu'il retrouve son fondant). Se congèle très bien en parts, jusqu'à 2 mois.",
+   "notes": "Recette de @salut_cheffe (Instagram, 16 février), pour 12 parts. La publication donne les ingrédients, la cuisson (25 min à 180 °C chaleur tournante), le moule et l'astuce : l'ordre des étapes est ma reconstitution d'une méthode classique de brownie. Nutrition estimée par part sur 12 parts, avec un chocolat noir dessert à environ 52 % de cacao.",
+   "nutri": {
+    "kcal": 300,
+    "P": 3,
+    "G": 31,
+    "L": 18,
+    "F": 1.5
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
