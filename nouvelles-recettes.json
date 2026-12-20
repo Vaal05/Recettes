@@ -1381,6 +1381,65 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/mayonnaise-traditionnelle.jpg"
+  },
+  {
+   "id": "quatre-quarts",
+   "nom": "Quatre-quarts moelleux à la crème",
+   "emoji": "🧈",
+   "cat": "Dessert",
+   "diff": "Facile",
+   "portions": 8,
+   "actif": 15,
+   "cuisson": 45,
+   "auteur": "nonofoodies_ (Instagram)",
+   "tags": [
+    "Gâteau",
+    "Goûter",
+    "Classique",
+    "Beurre"
+   ],
+   "desc": "Le quatre-quarts tout simple, comme celui de nos grands-mères, avec une petite touche de crème fraîche épaisse qui le rend encore plus moelleux. Cuit dans un petit moule de 18 cm, il gonfle bien haut et dore joliment.",
+   "ingredients": [
+    "## Pour un petit moule d'environ 18 cm",
+    "3 œufs",
+    "150 g de sucre",
+    "180 g de farine",
+    "1 bonne pincée de sel (à ajouter avec la farine)",
+    "1/2 sachet de levure chimique (≈ 5,5 g)",
+    "3 c. à soupe de crème fraîche épaisse (pas de légère)",
+    "150 g de beurre fondu, tiédi",
+    "1 c. à café d'arôme de vanille (facultatif)"
+   ],
+   "etapes": [
+    "Préchauffe le four à 180 °C. Fais fondre le beurre et laisse-le tiédir. Beurre et farine ton moule de 18 cm (ou chemise-le de papier cuisson).",
+    "Dans un grand bol, fouette les œufs avec le sucre quelques minutes, jusqu'à ce que le mélange blanchisse et devienne mousseux.",
+    "Ajoute la crème fraîche épaisse et la vanille, puis verse le beurre fondu tiède en filet en mélangeant.",
+    "Mélange la farine, la levure et la pincée de sel, puis incorpore-les à la préparation, juste ce qu'il faut pour obtenir une pâte lisse (sans trop travailler).",
+    "Verse la pâte dans le moule et enfourne pour environ 45 minutes à 180 °C. Selon ton four, il peut falloir un peu plus : la pointe d'un couteau doit ressortir sèche.",
+    "Laisse tiédir une dizaine de minutes avant de démouler, puis laisse refroidir sur une grille."
+   ],
+   "astuces": [
+    "Si le dessus colore trop vite avant que le cœur soit cuit, couvre-le d'une feuille de papier aluminium pour la fin de cuisson.",
+    "Le beurre doit être fondu mais tiède, pas brûlant : trop chaud, il risque de « cuire » les œufs.",
+    "Avec un moule plus grand (type moule à cake de 24-26 cm), le gâteau sera moins haut et cuira un peu plus vite : commence à vérifier vers 35 minutes.",
+    "Pour varier : un zeste de citron ou d'orange dans la pâte, ou une pointe de rhum à la place de la vanille."
+   ],
+   "conservation": [
+    "Se garde 3 à 4 jours à température ambiante, bien emballé dans un film ou une boîte hermétique. Il est souvent encore meilleur le lendemain.",
+    "Se congèle très bien en tranches, emballées individuellement (jusqu'à 2 mois)."
+   ],
+   "notes": "Recette de nonofoodies_ (série « Bree Van de Kamp »), repérée sur Instagram. La publication ne donnait que les ingrédients et la cuisson (45 min à 180 °C, peut-être un peu plus) : les étapes suivent la méthode classique du quatre-quarts, et les 15 minutes de préparation et les 8 parts sont mes estimations. La photo de couverture montre la pâte dans le bol (c'est l'image de la vidéo), pas le gâteau cuit : tu pourras la remplacer par la photo du tien. Nutrition estimée par part (1/8) avec des œufs de 50 g, une crème fraîche à 30 % de matières grasses (≈ 60 g pour 3 c. à soupe) et du beurre doux : environ 2 750 kcal pour tout le gâteau.",
+   "nutri": {
+    "kcal": 345,
+    "P": 5,
+    "G": 36,
+    "L": 20,
+    "F": 0.6
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/quatre-quarts.jpg"
   }
  ]
 }
