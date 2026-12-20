@@ -2076,6 +2076,60 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "cheesecake-nyc",
+   "nom": "Cheesecake New York",
+   "emoji": "🍰",
+   "cat": "Dessert",
+   "diff": "Moyenne",
+   "portions": 10,
+   "actif": 25,
+   "cuisson": 75,
+   "auteur": "cuisineenscene",
+   "tags": [
+    "Cheesecake",
+    "New York",
+    "Spéculoos",
+    "Vanille",
+    "À préparer la veille"
+   ],
+   "desc": "Le grand classique new-yorkais : un fond croustillant aux spéculoos et une crème dense, onctueuse et bien vanillée. Une cuisson douce et une longue nuit au frais, et il ne reste plus qu'à le partager.",
+   "ingredients": [
+    "## Pour le fond (moule de 20 cm)",
+    "180 g de spéculoos",
+    "65 g de beurre fondu",
+    "1 pincée de sel",
+    "1 pincée de cannelle",
+    "## Pour la crème",
+    "750 g de fromage à tartiner (type Philadelphia)",
+    "150 g de sucre",
+    "3 œufs + 2 jaunes",
+    "125 ml de crème liquide entière",
+    "1 c. à soupe de vanille liquide",
+    "Les graines d'1 gousse de vanille"
+   ],
+   "etapes": [
+    "Préchauffe le four à 200 °C.",
+    "Mixe les spéculoos avec le beurre fondu, le sel et la cannelle. Tasse bien le mélange au fond du moule.",
+    "Bats ensemble le fromage, le sucre, les œufs et les jaunes, la crème, la vanille liquide et les graines de vanille, jusqu'à obtenir une crème bien lisse.",
+    "Verse la crème sur le fond biscuité.",
+    "Enfourne 15 min à 200 °C, puis baisse le four à 100 °C et laisse cuire encore 1 h.",
+    "Laisse refroidir complètement, puis mets au frais au moins 24 h (48 h, c'est l'idéal)."
+   ],
+   "astuces": "Sors le fromage, les œufs et la crème du frigo une bonne heure avant : la crème sera lisse sans grumeaux. Bats juste ce qu'il faut, sans trop incorporer d'air, pour limiter les fissures. À la fin de la cuisson, le centre doit encore trembloter légèrement : il se raffermit au froid. Pour démouler proprement, passe une lame chaude le long du bord.",
+   "conservation": "Se garde 4 à 5 jours au frigo, bien filmé. Il se congèle aussi très bien, entier ou en parts (environ 2 mois) : laisse-le décongeler une nuit au frigo.",
+   "notes": "Recette trouvée sur Instagram (cuisineenscene), pour un moule de 20 cm. J'ai compté 10 parts. Le temps actif est estimé ; la cuisson compte 15 min à 200 °C puis 1 h à 100 °C, sans le repos de 24 à 48 h au frais. La capture ne montre pas le gâteau, donc pas de photo de couverture : tu pourras ajouter la tienne.",
+   "nutri": {
+    "kcal": 435,
+    "P": 8,
+    "G": 31,
+    "L": 31,
+    "F": 0.5
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
