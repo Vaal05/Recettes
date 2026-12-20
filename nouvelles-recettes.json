@@ -1672,6 +1672,70 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "lasagne-poele",
+   "nom": "Lasagne à la poêle",
+   "emoji": "🍝",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 15,
+   "cuisson": 30,
+   "auteur": "don_sido_",
+   "tags": [
+    "Pâtes",
+    "Bœuf",
+    "Une seule poêle",
+    "Étudiant",
+    "Réconfortant",
+    "Halal"
+   ],
+   "desc": "Tout le goût d'une lasagne, sans four et sans montage : la sauce bolognaise crémeuse mijote dans la poêle, les feuilles de lasagne cassées y cuisent directement, puis on termine avec ricotta, mozzarella et parmesan fondants. Parfait pour un souper simple et généreux.",
+   "ingredients": [
+    "## Sauce",
+    "1 c. à soupe d'huile d'olive",
+    "1 oignon, haché",
+    "3 gousses d'ail, hachées",
+    "500 g de viande hachée (bœuf)",
+    "1 c. à café de sel",
+    "1 c. à café de poivre",
+    "1 c. à café de paprika",
+    "1 c. à café d'origan",
+    "1 c. à soupe de concentré de tomate",
+    "1 boîte (400 g) de pulpe de tomate",
+    "200 ml de crème légère fluide",
+    "2 feuilles de laurier",
+    "200 ml d'eau environ (à ajuster)",
+    "## Pâtes et fromages",
+    "200 g de feuilles de lasagne environ (9 à 10 feuilles), cassées en morceaux",
+    "150 g de ricotta environ",
+    "125 g de mozzarella (1 boule), en morceaux",
+    "30 g de parmesan râpé environ",
+    "Quelques feuilles de basilic frais"
+   ],
+   "etapes": [
+    "Fais chauffer l'huile d'olive dans une grande poêle profonde (ou une sauteuse avec couvercle) à feu moyen. Fais revenir l'oignon 3 à 4 minutes, puis ajoute l'ail 1 minute.",
+    "Ajoute la viande hachée et fais-la dorer en l'émiettant. Assaisonne avec le sel, le poivre, le paprika et l'origan.",
+    "Ajoute le concentré de tomate et laisse-le cuire 1 minute en remuant, puis verse la pulpe de tomate, la crème et l'eau. Ajoute les feuilles de laurier et porte à petits frémissements.",
+    "Enfonce les morceaux de lasagne dans la sauce pour qu'ils soient bien recouverts. Couvre et laisse cuire à feu doux 15 à 20 minutes en remuant de temps en temps, jusqu'à ce que les pâtes soient tendres. Si la sauce devient trop épaisse, rajoute un peu d'eau.",
+    "Retire les feuilles de laurier. Dépose des cuillerées de ricotta sur le dessus, puis la mozzarella et le parmesan.",
+    "Couvre à nouveau 3 à 5 minutes, le temps que les fromages fondent.",
+    "Parsème de basilic frais et sers directement dans la poêle."
+   ],
+   "astuces": "Tu peux remplacer les feuilles de lasagne par des mafaldine ou des pâtes courtes. Pour un dessus gratiné, passe la poêle (si elle va au four) quelques minutes sous le gril. Garde la sauce assez liquide au départ : les pâtes l'absorbent en cuisant.",
+   "conservation": "3 jours au réfrigérateur dans une boîte hermétique. Réchauffe à la poêle avec un petit fond d'eau ou au micro-ondes.",
+   "notes": "Recette de @don_sido_ (Instagram, février 2025), pour 4 personnes. La publication ne donne que les ingrédients : les étapes, les temps, l'eau ajoutée et les quantités de pâtes, ricotta, mozzarella et parmesan sont une estimation de ma part. Nutrition estimée par portion avec du bœuf haché 15 % MG, une crème légère à 12 %, 200 g de lasagnes sèches et les quantités de fromage indiquées.",
+   "nutri": {
+    "kcal": 785,
+    "P": 44,
+    "G": 47,
+    "L": 40,
+    "F": 3
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
