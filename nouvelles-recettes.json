@@ -2182,6 +2182,65 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "tartines-tomates-roties-grison",
+   "nom": "Tartines aux tomates rôties, pesto & viande des Grisons",
+   "emoji": "🍅",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 2,
+   "actif": 15,
+   "cuisson": 20,
+   "auteur": "ysalinediet",
+   "tags": [
+    "Tartines",
+    "Tomates",
+    "Léger",
+    "Rapide",
+    "Équilibré"
+   ],
+   "desc": "De grandes tartines de pain complet frottées à l'ail, garnies de cottage cheese, de tomates cerises rôties au thym et de fines tranches de viande des Grisons, avec un filet de pesto. Servies avec une salade de roquette et de tomates fraîches : un repas simple, frais et bien équilibré.",
+   "ingredients": [
+    "## Tartines",
+    "2 grandes tranches de pain complet",
+    "250 g de tomates cerises",
+    "2 gousses d'ail (1 pour les tomates, 1 pour le pain)",
+    "2 c. à soupe d'huile d'olive (1 pour les tomates, 1 pour le pain)",
+    "Sel, poivre et thym",
+    "2 c. à café de pesto",
+    "6 tranches de viande des Grisons",
+    "4 c. à soupe de cottage cheese",
+    "## Accompagnement",
+    "8 poignées de roquette",
+    "250 g de tomates cerises",
+    "## Sauce pesto",
+    "1 c. à café de pesto",
+    "1 à 2 c. à soupe d'eau"
+   ],
+   "etapes": [
+    "Préchauffe le four à 180 °C.",
+    "Mets 250 g de tomates cerises dans un plat. Ajoute 1 gousse d'ail hachée, 1 c. à soupe d'huile d'olive, du sel, du poivre et du thym, puis mélange.",
+    "Fais rôtir les tomates 20 min à 180 °C, jusqu'à ce qu'elles soient fondantes et légèrement éclatées.",
+    "Pendant ce temps, badigeonne les tranches de pain avec le reste d'huile d'olive et fais-les griller (au four en fin de cuisson ou au grille-pain). Frotte-les ensuite avec la deuxième gousse d'ail coupée en deux.",
+    "Étale le pesto sur le pain, puis le cottage cheese.",
+    "Dépose les tomates rôties, puis les tranches de viande des Grisons.",
+    "Pour la sauce, délaye 1 c. à café de pesto avec un peu d'eau pour le rendre plus liquide, et verse-la en filet sur les tartines.",
+    "Sers avec la roquette et les tomates cerises fraîches coupées en deux."
+   ],
+   "astuces": "Les quantités sont à adapter selon ta faim. Au Québec, la viande des Grisons se trouve parfois en épicerie fine ; la bresaola (bœuf séché italien) la remplace très bien. Tu peux aussi assaisonner la salade avec la sauce pesto.",
+   "conservation": "À manger tout de suite, pour que le pain reste croustillant. Les tomates rôties se gardent 3 jours au frigo dans une boîte hermétique.",
+   "notes": "Recette trouvée sur Instagram (ysalinediet). La publication ne donne que les ingrédients et la cuisson des tomates : l'ordre des étapes, le temps actif et la façon de griller le pain sont mes hypothèses. Je suppose aussi que le pesto de la sauce s'ajoute aux 2 c. à café des tartines. Nutrition estimée pour 1 portion (1 tartine + la moitié de l'accompagnement), avec une tranche de pain complet d'environ 60 g, 4 poignées de roquette (environ 80 g) et environ 25 g de viande des Grisons ; l'huile d'olive pèse pour plus d'un quart des calories. La capture ne montre pas le plat, donc pas de photo de couverture : tu pourras ajouter la tienne.",
+   "nutri": {
+    "kcal": 455,
+    "P": 24,
+    "G": 40,
+    "L": 22,
+    "F": 9
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
