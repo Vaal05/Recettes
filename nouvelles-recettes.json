@@ -1329,6 +1329,58 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "mayonnaise-traditionnelle",
+   "nom": "Mayonnaise traditionnelle",
+   "emoji": "🥚",
+   "cat": "Sauce & base",
+   "diff": "Moyenne",
+   "portions": 10,
+   "actif": 10,
+   "cuisson": 0,
+   "auteur": "happycook.fr (Instagram)",
+   "tags": [
+    "Sauce",
+    "3 ingrédients",
+    "Sans cuisson",
+    "Classique"
+   ],
+   "desc": "La vraie mayonnaise, celle de toujours : un jaune d'œuf, de l'huile d'olive et une pincée de sel. Pas de précipitation, juste un bon coup de main pour voir l'émulsion se former et devenir dense, brillante et parfaitement liée.",
+   "ingredients": [
+    "1 jaune d'œuf très frais, à température ambiante",
+    "150 ml d'huile d'olive",
+    "1 pincée de sel"
+   ],
+   "etapes": [
+    "Sors l'œuf du frigo à l'avance pour qu'il soit à température ambiante, comme l'huile. Sépare le jaune du blanc.",
+    "Place le jaune d'œuf dans un mortier (ou un bol) avec le sel et commence à le travailler doucement.",
+    "Ajoute l'huile petit à petit, d'abord goutte à goutte, puis en filet fin et constant, sans jamais arrêter de mélanger.",
+    "Garde un rythme régulier et un geste ferme, sans te presser. En quelques minutes, l'émulsion se forme et se transforme en une mayonnaise dense, brillante et bien liée. Goûte et rectifie le sel."
+   ],
+   "astuces": [
+    "Le secret, c'est la patience au début : tant que la mayonnaise n'a pas « pris », ajoute l'huile vraiment goutte à goutte. Une fois qu'elle épaissit, tu peux verser un peu plus vite.",
+    "Si elle tranche (elle devient liquide et huileuse), mets un nouveau jaune d'œuf ou 1 c. à café d'eau tiède dans un bol propre et réincorpore la mayonnaise ratée petit à petit, en fouettant.",
+    "L'huile d'olive donne un goût assez fort, parfois un peu amer. Si tu préfères plus doux, fais moitié olive, moitié huile neutre (tournesol, canola).",
+    "Évite le mixeur avec 100 % d'huile d'olive vierge extra : le battage rapide a tendance à la rendre amère. Le mortier ou le fouet, c'est parfait.",
+    "Pour varier : un peu de moutarde de Dijon au départ (elle aide aussi l'émulsion), un filet de citron ou de vinaigre à la fin, ou de l'ail écrasé pour une sorte d'aïoli."
+   ],
+   "conservation": [
+    "Avec un jaune cru, la mayonnaise maison se garde au frigo dans un pot bien fermé, 24 à 48 h maximum.",
+    "Utilise des œufs très frais, et évite d'en servir aux femmes enceintes, aux jeunes enfants, aux personnes âgées ou fragiles (œuf cru)."
+   ],
+   "notes": "Recette de happycook.fr, repérée sur Instagram (merci miquelisimo, cité dans la publication). La publication ne donnait ni temps ni nombre de portions : 10 minutes de préparation et 10 portions d'environ 1 c. à soupe bien pleine (≈ 15 g) sont mes estimations ; la recette donne environ 160 g de mayonnaise. Difficulté « Moyenne » car l'émulsion à la main demande un peu de pratique. Nutrition estimée par portion à partir de 150 ml d'huile d'olive (≈ 138 g, ≈ 1 220 kcal) et d'un jaune d'œuf (≈ 17 g, ≈ 55 kcal), le tout divisé par 10 : c'est une sauce presque entièrement faite de matières grasses.",
+   "nutri": {
+    "kcal": 128,
+    "P": 0.3,
+    "G": 0,
+    "L": 14,
+    "F": 0
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/mayonnaise-traditionnelle.jpg"
   }
  ]
 }
