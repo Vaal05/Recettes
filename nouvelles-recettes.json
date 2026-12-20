@@ -944,6 +944,70 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/apple-crumble-cake.jpg"
+  },
+  {
+   "id": "dibi-agneau",
+   "nom": "Dibi d'agneau",
+   "emoji": "🍖",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 6,
+   "actif": 25,
+   "cuisson": 110,
+   "auteur": "cookwithbash (Instagram)",
+   "tags": [
+    "Sénégal",
+    "Fumé",
+    "À partager"
+   ],
+   "desc": "Le dibi, c'est l'agneau grillé star du Sénégal et du Mali : une viande massée à la moutarde, au poivre et au piment, cuite doucement en papillote sur un lit d'oignons rouges, puis saisie au grill et parfumée d'une touche de fumée.",
+   "ingredients": [
+    "1,5 kg d'agneau (gigot ou collier), en morceaux avec l'os",
+    "2 gros oignons rouges émincés",
+    "2 c. à soupe de moutarde",
+    "2 c. à soupe de poivre noir moulu",
+    "1 c. à café de piment (ou selon tes goûts)",
+    "1 filet d'huile neutre (arachide ou tournesol)",
+    "Sel",
+    "Papier cuisson et papier aluminium pour la papillote",
+    "## Pour le fumage (une des trois méthodes)",
+    "Copeaux d'acacia ou de pommier (fumoir)",
+    "ou quelques branches de thym ou de romarin",
+    "ou 1 morceau de charbon de bois + 1 filet d'huile"
+   ],
+   "etapes": [
+    "Coupe l'agneau en gros morceaux si ce n'est pas déjà fait (demande au boucher de couper le gigot ou le collier avec l'os). Sèche-les avec du papier absorbant.",
+    "Mets la viande dans un grand saladier avec la moutarde, le poivre, le piment, le sel et le filet d'huile. Masse longuement à la main, 3 à 5 min, pour faire pénétrer l'assaisonnement partout.",
+    "Préchauffe le four à 180 °C (350 °F). Pose une grande feuille de papier aluminium, puis une feuille de papier cuisson par-dessus. Répartis la moitié des oignons, dépose la viande, puis le reste des oignons.",
+    "Referme le papier cuisson, puis l'aluminium, en pinçant bien les bords pour que la papillote soit étanche. Enfourne environ 1 h 30 : la viande doit être tendre quand tu la piques avec un couteau.",
+    "Ouvre la papillote avec précaution (vapeur brûlante) et récupère le jus de cuisson dans un bol. Garde-le, il servira à la fin.",
+    "Passe le four en mode grill. Étale la viande et les oignons sur une plaque et fais griller 5 à 10 min, juste le temps que les bords colorent.",
+    "Fume la viande avec la méthode de ton choix (voir les astuces), 5 à 10 min, puis arrose-la avec le jus de cuisson réservé et sers aussitôt avec les oignons."
+   ],
+   "astuces": [
+    "Le secret, c'est le massage : c'est lui qui fait pénétrer l'assaisonnement, bien plus que le temps de repos.",
+    "Au grill, 5 à 10 min suffisent. Au-delà, tu dessèches la viande et tu perds tout le moelleux gagné en papillote.",
+    "Fumage, méthode 1 : au fumoir électrique encore chaud avec des copeaux d'acacia ou de pommier, 10 min. Goût fumé net, sans recuire la viande.",
+    "Fumage, méthode 2 : chauffe une poêle à sec, jettes-y du thym ou du romarin et couvre la viande (posée à côté ou par-dessus) avec un saladier, 5 à 10 min.",
+    "Fumage, méthode 3 : pose un charbon bien rouge dans un petit bol ou une barquette d'aluminium au milieu de la viande, verse un filet d'huile dessus et couvre aussitôt. Fumée instantanée, c'est le résultat le plus intense. À faire sur une surface résistante à la chaleur, en aérant bien la cuisine ensuite.",
+    "Au Sénégal, on le sert souvent avec une sauce oignons-moutarde, du piment et du pain baguette ou des frites."
+   ],
+   "conservation": [
+    "3 jours au frigo dans une boîte hermétique, avec un peu de jus de cuisson pour qu'elle ne sèche pas.",
+    "Réchauffe à couvert au four doux (150 °C) avec une cuillère de jus, puis un coup de grill rapide si tu veux retrouver le croustillant.",
+    "Se congèle cuit jusqu'à 2 mois."
+   ],
+   "notes": "Recette de cookwithbash repérée sur Instagram (le nom était à moitié caché sur ma capture, à vérifier). La publication donnait les ingrédients, les astuces et les méthodes de fumage, mais pas les étapes ni les temps : la cuisson en papillote à 180 °C pendant environ 1 h 30 et les 6 portions sont des hypothèses, à ajuster après un premier essai (le collier peut demander un peu plus longtemps que le gigot). 2 c. à soupe de poivre, c'est la quantité d'origine : ça pique, réduis si tu préfères. Nutrition estimée par portion en supposant environ 1,1 kg de viande comestible (os retirés), gigot crû à environ 200 kcal/100 g, toute l'huile et tous les oignons comptés ; une partie du gras part dans le jus, donc c'est plutôt une estimation haute.",
+   "nutri": {
+    "kcal": 440,
+    "P": 33,
+    "G": 8,
+    "L": 30,
+    "F": 2
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
