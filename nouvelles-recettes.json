@@ -1848,6 +1848,62 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "gnocchis-farcis-gorgonzola",
+   "nom": "Gnocchis farcis au gorgonzola, speck croustillant",
+   "emoji": "🧀",
+   "cat": "Plat",
+   "diff": "Moyenne",
+   "portions": 5,
+   "actif": 60,
+   "cuisson": 30,
+   "auteur": "cookingwithbello",
+   "tags": [
+    "Italien",
+    "Fromage",
+    "Pommes de terre",
+    "Fait maison",
+    "Réconfortant"
+   ],
+   "desc": "Des gnocchis de pomme de terre maison qui cachent un cœur coulant de gorgonzola, servis avec du speck bien croustillant, du parmesan et un trait de crème. Un plat généreux, parfait pour un dîner cocooning.",
+   "ingredients": [
+    "## Gnocchis",
+    "1 kg de pommes de terre à peau rouge (farineuses de préférence)",
+    "300 g de farine (+ un peu pour le plan de travail)",
+    "1 œuf moyen",
+    "1 pincée de sel",
+    "100 g de gorgonzola",
+    "## Sauce",
+    "60 g de beurre",
+    "150 g de speck (ou jambon de la Forêt-Noire)",
+    "6 à 7 c. à soupe de crème 35 %",
+    "80 g de parmesan râpé",
+    "Quelques feuilles de sauge fraîche (facultatif)"
+   ],
+   "etapes": [
+    "Fais cuire les pommes de terre entières, avec la peau, dans une grande casserole d'eau salée pendant 20 à 25 minutes, jusqu'à ce qu'un couteau s'y enfonce sans résistance. Laisse-les tiédir juste assez pour pouvoir les manipuler, puis pèle-les.",
+    "Écrase-les encore chaudes à la fourchette ou, mieux, au presse-purée. Ajoute la farine, l'œuf et la pincée de sel, puis mélange.",
+    "Pétris rapidement sur un plan fariné jusqu'à obtenir une pâte lisse et souple. Coupe un morceau et roule-le en boudin d'environ 2 cm d'épaisseur.",
+    "Tranche le boudin en tronçons de 3 cm, puis aplatis chaque morceau du bout des doigts pour former un petit carré.",
+    "Coupe le gorgonzola en petits dés. Pose un dé au centre de chaque carré, referme soigneusement la pâte autour en pinçant bien, puis roule entre tes paumes pour former une petite boule. Réserve sur un plateau fariné et recommence avec le reste de la pâte.",
+    "Pour la sauce, coupe le speck en lanières. Fais-le revenir dans une grande poêle avec le beurre jusqu'à ce qu'il soit croustillant (ajoute la sauge à ce moment-là si tu en as).",
+    "Fais cuire les gnocchis par petites quantités dans une grande casserole d'eau salée frémissante. Dès qu'ils remontent à la surface (2 à 3 minutes), récupère-les à l'écumoire.",
+    "Mets-les directement dans la poêle avec le speck. Ajoute le parmesan râpé et la crème, mélange délicatement et sers aussitôt. Buon appetito !"
+   ],
+   "astuces": "Écrase les pommes de terre quand elles sont encore chaudes et ne pétris pas trop longtemps : une pâte trop travaillée donne des gnocchis caoutchouteux. Si elle colle beaucoup, ajoute un peu de farine, petit à petit. Pour que le fromage ne s'échappe pas à la cuisson, soude bien la pâte et vérifie qu'aucun bout de gorgonzola ne dépasse. Cuis les gnocchis à frémissement plutôt qu'à gros bouillons.",
+   "conservation": "Les gnocchis crus se congèlent très bien : étale-les à plat sur un plateau fariné, congèle-les 2 heures, puis mets-les en sac (jusqu'à 2 mois). Fais-les cuire directement sans les décongeler, 1 à 2 minutes de plus. Une fois cuits et en sauce, ils se gardent 1 à 2 jours au réfrigérateur et se réchauffent à la poêle avec un filet de crème.",
+   "notes": "Recette de @cookingwithbello (Instagram), annoncée pour 4 à 6 personnes : j'ai compté 5 portions. Le temps actif (environ 1 h, surtout pour farcir les gnocchis un à un) est mon estimation. Nutrition estimée par portion sur 5 portions, avec du speck à environ 300 kcal/100 g et 7 c. à soupe de crème 35 % (environ 100 ml). C'est un plat riche : sur 6 portions, compte environ 640 kcal.",
+   "nutri": {
+    "kcal": 765,
+    "P": 29,
+    "G": 81,
+    "L": 36,
+    "F": 5
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
