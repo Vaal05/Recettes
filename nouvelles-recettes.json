@@ -253,6 +253,61 @@
       "fav": false,
       "photo": null,
       "photoUrl": "photos/salade-betteraves.jpg"
+    },
+    {
+      "id": "gateau-chocolat-yann-couvreur",
+      "nom": "Gâteau au chocolat de Yann Couvreur",
+      "emoji": "🍫",
+      "cat": "Dessert",
+      "diff": "Facile",
+      "portions": 8,
+      "actif": 20,
+      "cuisson": 40,
+      "auteur": "franceinter",
+      "tags": [
+        "Gourmand",
+        "À partager"
+      ],
+      "desc": "Le gâteau au chocolat d'exception du pâtissier Yann Couvreur : un mélange de chocolat noir et au lait, une pointe de fleur de sel et une cuisson douce à 145 °C pour un cœur fondant.",
+      "ingredients": [
+        "200 g de chocolat noir",
+        "200 g de chocolat au lait",
+        "200 g de beurre (+ un peu pour le moule)",
+        "½ c. à café de fleur de sel",
+        "6 œufs (300 g)",
+        "190 g de sucre semoule",
+        "100 g de farine T55 (farine tout usage au Québec)",
+        "Cacao amer en poudre"
+      ],
+      "etapes": [
+        "Dans une casserole, fais fondre le beurre avec la fleur de sel.",
+        "Pendant ce temps, concasse les chocolats puis ajoute-les au beurre fondu. Laisse fondre en mélangeant régulièrement à la maryse, jusqu'à obtenir une préparation lisse et homogène.",
+        "Dans un cul-de-poule, fouette les œufs avec le sucre jusqu'à ce que le mélange blanchisse, puis incorpore la farine tamisée.",
+        "Ajoute la préparation au chocolat et mélange soigneusement.",
+        "Préchauffe le four à 145 °C (environ 290 °F).",
+        "Verse l'appareil dans un moule de 20 cm de diamètre, graissé et chemisé de papier sulfurisé.",
+        "Fais cuire 40 minutes.",
+        "Sors le gâteau du four et laisse-le refroidir complètement avant de saupoudrer le dessus de cacao amer."
+      ],
+      "astuces": [
+        "Ne coupe pas le gâteau tiède : en refroidissant, il se raffermit et prend sa texture fondante.",
+        "Laisse le chocolat fondu tiédir un peu avant de l'ajouter aux œufs pour qu'ils ne cuisent pas.",
+        "Saupoudre le cacao à travers une petite passoire pour un voile bien régulier."
+      ],
+      "conservation": [
+        "Se garde 3 à 4 jours sous cloche ou bien emballé, à température ambiante ou au frigo. Sors-le 30 min avant de le déguster s'il était au frais."
+      ],
+      "notes": "Recette de Yann Couvreur, partagée par France Inter et validée par François-Régis Gaudry (Instagram). Le temps de préparation (20 min) est estimé. Nutrition estimée avec un chocolat noir à environ 60-70 % de cacao, sans compter le cacao de finition.",
+      "nutri": {
+        "kcal": 655,
+        "P": 10,
+        "G": 57,
+        "L": 42,
+        "F": 3
+      },
+      "note": 0,
+      "fav": false,
+      "photo": null
     }
   ]
 }
