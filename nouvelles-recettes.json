@@ -1440,6 +1440,77 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/quatre-quarts.jpg"
+  },
+  {
+   "id": "kwati-nepalais",
+   "nom": "Kwati, soupe népalaise aux cinq légumineuses",
+   "emoji": "🫘",
+   "cat": "Soupe",
+   "diff": "Facile",
+   "portions": 6,
+   "actif": 20,
+   "cuisson": 70,
+   "auteur": "Tiana Salles, via France Inter (François-Régis Gaudry)",
+   "tags": [
+    "Végétal",
+    "Népal",
+    "Légumineuses",
+    "Réconfortant",
+    "Batch cooking"
+   ],
+   "desc": "Une soupe népalaise toute simple et 100 % végétale, qui mélange cinq légumineuses parfumées à l'ail, au gingembre, au cumin et au curcuma. Nourrissante et réconfortante, elle se sert chaude avec du riz ou un pain plat. Pense à lancer le trempage la veille.",
+   "ingredients": [
+    "## Légumineuses (à faire tremper la veille)",
+    "100 g de haricots rouges secs",
+    "100 g de pois chiches secs",
+    "100 g de lentilles noires ou vertes",
+    "100 g de graines de soja",
+    "100 g de haricots mungo (soja vert)",
+    "2 litres d'eau",
+    "## Base aromatique",
+    "1 c. à soupe d'huile végétale",
+    "2 oignons",
+    "5 gousses d'ail",
+    "1 c. à soupe de gingembre frais râpé",
+    "1 c. à café de cumin moulu",
+    "1 c. à café de curcuma moulu",
+    "1 piment rouge séché (facultatif)",
+    "Sel et poivre",
+    "## Pour servir",
+    "Riz ou pain plat (naan, chapati)"
+   ],
+   "etapes": [
+    "La veille : mets toutes les légumineuses dans un grand saladier, couvre largement d'eau froide et laisse tremper au moins 12 heures (ou toute la nuit).",
+    "Le jour J : égoutte les légumineuses, rince-les soigneusement et mets-les dans une grande casserole avec les 2 litres d'eau.",
+    "Porte à ébullition et laisse bouillir franchement une dizaine de minutes (important pour les haricots rouges), puis baisse à feu moyen et laisse cuire jusqu'à ce qu'elles soient tendres. Compte 20 à 45 minutes selon la recette, mais souvent plus avec des légumineuses bien sèches : goûte un haricot rouge, un pois chiche et une graine de soja, ce sont les plus longs.",
+    "Pendant ce temps, écrase l'ail et hache les oignons.",
+    "Fais chauffer l'huile dans une poêle. Ajoute l'ail, le gingembre et les oignons, et fais revenir jusqu'à ce qu'ils soient dorés.",
+    "Ajoute le curcuma, le cumin et, si tu veux, le piment rouge. Fais revenir encore quelques minutes à feu doux pour que les épices libèrent leurs arômes.",
+    "Verse ce mélange dans les légumineuses cuites, sale, poivre, puis laisse mijoter encore 15 à 20 minutes.",
+    "Sers bien chaud, avec du riz ou un pain plat."
+   ],
+   "astuces": [
+    "Ne sale qu'à la fin : le sel en début de cuisson peut durcir la peau des légumineuses.",
+    "Au Népal, le kwati se prépare traditionnellement avec des légumineuses germées (2 à 3 jours après le trempage) : elles cuisent plus vite et sont plus digestes. Tu peux essayer si tu as le temps.",
+    "Les graines de soja, les pois chiches et les haricots rouges sont bien plus longs à cuire que les lentilles et les mungo. Pour éviter que les petites ne tournent en purée, tu peux lancer ces trois-là seuls pendant 30 à 40 minutes avant d'ajouter les lentilles et les mungo.",
+    "Une cocotte-minute fait gagner beaucoup de temps (environ 20 à 25 minutes sous pression).",
+    "Un filet de citron et un peu de coriandre fraîche au moment de servir réveillent bien la soupe."
+   ],
+   "conservation": [
+    "Se garde 3 à 4 jours au réfrigérateur dans une boîte hermétique. Elle épaissit en refroidissant : ajoute un peu d'eau en la réchauffant.",
+    "Se congèle très bien en portions, jusqu'à 3 mois."
+   ],
+   "notes": "Recette du livre « Népal, récit intime et recettes uniques » de la journaliste Tiana Salles, présentée par François-Régis Gaudry sur France Inter et repérée sur Instagram. Les étapes reprennent la publication ; j'ai seulement ajouté l'ébullition franche pour les haricots rouges et une indication de temps plus réaliste pour les légumineuses les plus longues. Nutrition estimée pour 1/6 de la recette, sans le riz ni le pain, à partir de valeurs moyennes pour des légumineuses sèches (le soja apporte l'essentiel des lipides).",
+   "nutri": {
+    "kcal": 350,
+    "P": 22,
+    "G": 39,
+    "L": 7.5,
+    "F": 12
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
