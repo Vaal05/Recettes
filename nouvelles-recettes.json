@@ -196,6 +196,63 @@
       "note": 0,
       "fav": false,
       "photo": null
+    },
+    {
+      "id": "salade-betteraves",
+      "nom": "Salade de betteraves, noix et féta",
+      "emoji": "🥗",
+      "cat": "Salade",
+      "diff": "Facile",
+      "portions": 4,
+      "actif": 15,
+      "cuisson": 0,
+      "auteur": "lesterrassesdadrien",
+      "tags": [
+        "Rapide",
+        "Végétarien",
+        "Sans cuisson"
+      ],
+      "desc": "Une salade toute simple et pleine de couleurs : des betteraves fondantes, de l'oignon rouge, des noix croquantes et de la féta, réunies par une vinaigrette au citron et à l'origan.",
+      "ingredients": [
+        "4 betteraves cuites",
+        "1 petit oignon rouge",
+        "1 poignée de noix (environ 30 g)",
+        "100 g de féta ou de fromage frais",
+        "3 c. à soupe d'huile d'olive au citron",
+        "½ citron",
+        "Sel",
+        "Poivre",
+        "Origan séché"
+      ],
+      "etapes": [
+        "Coupe les betteraves en dés ou en fines tranches.",
+        "Émince très finement l'oignon rouge.",
+        "Concasse grossièrement les noix.",
+        "Dans un saladier, prépare la sauce : le jus du ½ citron, le sel, le poivre et l'huile d'olive au citron, puis saupoudre d'origan.",
+        "Ajoute les betteraves, l'oignon et les noix à la sauce et mélange délicatement.",
+        "Parsème de féta en dés ou de fromage frais émietté, puis régale-toi !"
+      ],
+      "astuces": [
+        "Pas d'huile d'olive au citron ? Prends une huile d'olive classique et ajoute un peu de zeste de citron.",
+        "Fais griller les noix 2 à 3 min à sec dans une poêle : elles seront encore plus parfumées.",
+        "Ajoute le fromage au dernier moment pour qu'il ne se colore pas en rose.",
+        "Un peu de persil ou de menthe fraîche apporte une jolie fraîcheur."
+      ],
+      "conservation": [
+        "Se garde 2 jours au frigo dans un contenant fermé, idéalement sans le fromage ni les noix, à ajouter au moment de servir."
+      ],
+      "notes": "Recette du mois des Terrasses d'Adrien (Instagram). Les temps et la quantité de féta (100 g) ne sont pas indiqués dans la recette, ils sont estimés.",
+      "nutri": {
+        "kcal": 270,
+        "P": 7,
+        "G": 16,
+        "L": 20,
+        "F": 3
+      },
+      "note": 0,
+      "fav": false,
+      "photo": null,
+      "photoUrl": "photos/salade-betteraves.jpg"
     }
   ]
 }
