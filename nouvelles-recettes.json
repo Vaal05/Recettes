@@ -1787,6 +1787,67 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "cocktail-crevettes-colombien",
+   "nom": "Cocktail de crevettes colombien",
+   "emoji": "🦐",
+   "cat": "Entrée",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 20,
+   "cuisson": 5,
+   "auteur": "colombiabiteclub",
+   "tags": [
+    "Crevettes",
+    "Colombie",
+    "Frais",
+    "Apéro",
+    "Rapide",
+    "Sans cuisson au four"
+   ],
+   "desc": "Le cóctel de camarones de la côte colombienne : des crevettes juste pochées, enrobées d'une sauce rosée au ketchup, mayonnaise, citron vert et oignon rouge, servies avec des craquelins. Un goût de plage et de vacances, prêt en moins de 30 minutes.",
+   "ingredients": [
+    "## Pour pocher les crevettes",
+    "300 g de crevettes crues, décortiquées et déveinées",
+    "1/2 oignon, coupé en gros morceaux",
+    "2 gousses d'ail, écrasées",
+    "Quelques tiges de coriandre",
+    "1 carotte, coupée en tronçons",
+    "1 feuille de laurier",
+    "Sel",
+    "## Pour le cocktail",
+    "100 g de ketchup",
+    "50 g de mayonnaise",
+    "50 g d'oignon rouge, très finement haché",
+    "Le jus de 2 citrons verts",
+    "20 g d'eau d'ail (voir astuces)",
+    "Sauce piquante, au goût",
+    "Coriandre fraîche, finement hachée",
+    "Sel et poivre",
+    "Craquelins soda (type saltines), pour servir"
+   ],
+   "etapes": [
+    "Dans une casserole d'eau, mets l'oignon, l'ail, les tiges de coriandre, la carotte, le laurier et le sel. Porte à ébullition.",
+    "Quand l'eau bout, plonge les crevettes et laisse-les cuire 2 minutes, juste le temps qu'elles deviennent roses et opaques.",
+    "Retire-les tout de suite et plonge-les dans un bol d'eau glacée : ce choc thermique arrête la cuisson et les garde tendres.",
+    "Égoutte-les et sèche-les bien avec du papier absorbant, pour que la sauce ne soit pas diluée.",
+    "Dans un saladier, mélange le ketchup, la mayonnaise, l'oignon rouge, le jus de citron vert, l'eau d'ail, la sauce piquante, la coriandre, le sel et le poivre.",
+    "Ajoute les crevettes, mélange bien pour les enrober et sers dans des verres ou des coupes, avec les craquelins à côté."
+   ],
+   "astuces": "L'eau d'ail (agua de ajo) se fait en mixant 1 ou 2 gousses d'ail avec un peu d'eau, puis en filtrant : tu obtiens le goût de l'ail sans morceaux. À défaut, une petite pointe d'ail râpé fait l'affaire. En Colombie, « limón » désigne le citron vert. Ne dépasse pas les 2 minutes de cuisson, sinon les crevettes deviennent caoutchouteuses. Le cocktail est encore meilleur après 20 à 30 minutes au frigo.",
+   "conservation": "À manger idéalement le jour même, bien frais. Se garde 24 h maximum au réfrigérateur dans une boîte hermétique. Ne se congèle pas.",
+   "notes": "Recette de @colombiabiteclub (Instagram, 20 mars). La publication ne précise ni le nombre de portions ni les quantités du bouillon de cuisson : les quantités d'oignon, d'ail, de carotte et de laurier sont mes suggestions, et j'ai compté 4 portions en entrée. Nutrition estimée par portion sur 4, avec du ketchup classique, une mayonnaise standard et environ 4 craquelins (20 g) par personne ; le bouillon de cuisson n'est pas compté.",
+   "nutri": {
+    "kcal": 270,
+    "P": 17,
+    "G": 23,
+    "L": 12,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
