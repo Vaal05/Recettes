@@ -773,6 +773,93 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "wraps-poulet-croustillant-houmous",
+   "nom": "Wraps de poulet croustillant & houmous",
+   "emoji": "🌯",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 6,
+   "actif": 30,
+   "cuisson": 20,
+   "auteur": "Iram (@iramsfoodstory), via eatinghealthytoday",
+   "tags": [
+    "Street food",
+    "Épicé",
+    "À partager"
+   ],
+   "desc": "Des pitas bien garnies de poulet mariné aux épices, sauce crémeuse à l'ail, salade d'oignon rouge au sumac et une bonne cuillère de houmous, puis dorées à la poêle pour un wrap croustillant.",
+   "ingredients": [
+    "## Poulet",
+    "900 g de blancs ou de hauts de cuisse de poulet désossés, coupés en lanières",
+    "2 c. à soupe de yaourt entier",
+    "2 c. à soupe d'huile d'olive",
+    "1 c. à café d'ail frais haché finement",
+    "Sel, selon ton goût",
+    "1 c. à soupe de paprika",
+    "½ c. à café de piment en poudre (chili powder)",
+    "½ c. à café de poivre noir",
+    "1 ½ c. à café de cumin moulu",
+    "½ c. à café de coriandre moulue",
+    "2 c. à café d'ail en poudre",
+    "1 c. à café d'oignon en poudre",
+    "1 c. à café d'origan",
+    "1 c. à soupe de jus de citron",
+    "## Sauce crémeuse à l'ail",
+    "180 ml de mayonnaise (¾ tasse)",
+    "120 ml de crème sure (½ tasse)",
+    "Sel, selon ton goût",
+    "1 c. à soupe de paprika",
+    "1 c. à soupe d'ail en poudre",
+    "½ c. à café de poivre noir",
+    "1 c. à soupe de jus de citron, et un peu plus selon ton goût",
+    "1 c. à soupe d'huile d'olive",
+    "2 à 3 c. à soupe d'eau froide, pour détendre la sauce",
+    "## Salade d'oignon au sumac",
+    "1 oignon rouge émincé finement",
+    "120 ml de tomate coupée en dés (½ tasse)",
+    "1 c. à soupe de persil haché",
+    "Sel, selon ton goût",
+    "1 c. à café de sumac",
+    "1 c. à soupe de jus de citron",
+    "## Montage",
+    "6 pitas fines (ou galettes type wrap)",
+    "240 ml de houmous à l'ail confit et à la ciboulette (1 tasse), ou nature",
+    "Un peu d'huile, pour dorer les pitas"
+   ],
+   "etapes": [
+    "Dans un saladier, mélange le yaourt, l'huile, l'ail, le jus de citron, le sel et toutes les épices du poulet. Ajoute les lanières de poulet, enrobe-les bien et laisse mariner au moins 30 min au frigo (idéalement 2 h, ou toute une nuit).",
+    "Pendant ce temps, prépare la sauce : fouette tous les ingrédients sauf l'eau, puis ajoute l'eau froide petit à petit jusqu'à obtenir une sauce nappante. Goûte et rectifie en sel et en citron. Réserve au frais.",
+    "Prépare la salade : mélange l'oignon, la tomate, le persil, le sel, le sumac et le jus de citron. Laisse reposer 10 min, le temps que l'oignon s'adoucisse.",
+    "Fais chauffer une grande poêle à feu moyen-vif avec un filet d'huile. Fais cuire le poulet en une seule couche (en deux fois si besoin) 8 à 12 min, en le retournant, jusqu'à ce qu'il soit bien doré et cuit à cœur (74 °C / 165 °F).",
+    "Monte les wraps : étale du houmous au centre de chaque pita, ajoute le poulet, la salade d'oignon et un peu de sauce, en laissant un bord libre tout autour. Replie le bas puis les côtés pour bien fermer.",
+    "Essuie la poêle, ajoute un peu d'huile et fais dorer les wraps 1 à 2 min de chaque côté, en commençant par le côté de la pliure, jusqu'à ce qu'ils soient croustillants. Sers aussitôt avec le reste de sauce."
+   ],
+   "astuces": [
+    "Laisse un peu d'espace sur les bords quand tu garnis la pita : elle se replie plus proprement et tient mieux pendant qu'elle dore (le conseil de la recette d'origine).",
+    "Les hauts de cuisse restent plus moelleux que les blancs, surtout si tu veux réchauffer le poulet le lendemain.",
+    "Le sumac se trouve facilement à Montréal dans les épiceries libanaises ou au rayon épices des grandes surfaces ; à défaut, un zeste de citron dépanne.",
+    "Pour alléger, mets environ la moitié de la sauce dans les wraps et garde le reste à part pour tremper."
+   ],
+   "conservation": [
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique.",
+    "Sauce : 4 à 5 jours au frigo. Salade d'oignon : 2 jours.",
+    "Garde les éléments séparés et monte les wraps au dernier moment, sinon la pita ramollit.",
+    "Le poulet mariné cru se congèle jusqu'à 2 mois ; décongèle-le une nuit au frigo."
+   ],
+   "notes": "Recette de @iramsfoodstory repérée sur Instagram (eatinghealthytoday). Ma capture ne montrait que les ingrédients : les étapes, les temps et les conversions (2 lb = 900 g, 1 tasse = 240 ml) sont de moi, à ajuster après un premier essai. J'ai supposé 6 wraps pour cette quantité de poulet. Nutrition estimée par wrap avec des blancs de poulet, toute la sauce répartie, une mayonnaise classique, une pita fine d'environ 60 g et 1 c. à café d'huile pour la dorer. Avec des hauts de cuisse, compte environ 60 kcal de plus ; avec la moitié de la sauce seulement, environ 130 kcal de moins.",
+   "nutri": {
+    "kcal": 770,
+    "P": 44,
+    "G": 45,
+    "L": 47,
+    "F": 5
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/wraps-poulet-croustillant-houmous.jpg"
   }
  ]
 }
