@@ -1597,6 +1597,81 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/bowls-poulet-miel-citron-vert.jpg"
+  },
+  {
+   "id": "crevettes-creme-beurre-riz",
+   "nom": "Crevettes cajun à la crème au beurre & riz",
+   "emoji": "🍤",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 6,
+   "actif": 15,
+   "cuisson": 20,
+   "auteur": "_https.dasean, via eatinghealthytoday",
+   "tags": [
+    "Crevettes",
+    "Cajun",
+    "Crémeux",
+    "Riz",
+    "Rapide",
+    "Réconfortant"
+   ],
+   "desc": "De grosses crevettes assaisonnées à la cajun, saisies puis enrobées d'une sauce crémeuse au beurre, à l'ail, au concentré de tomate, aux herbes et à une touche de citron. Servies sur un riz bien moelleux, c'est un souper simple et réconfortant, plein de goût.",
+   "ingredients": [
+    "## Crevettes et assaisonnement",
+    "900 g (2 lb) de très grosses crevettes crues, décortiquées et bien épongées",
+    "4 c. à café d'assaisonnement créole ou cajun",
+    "1 c. à café d'assaisonnement italien",
+    "1 c. à café d'ail en poudre",
+    "1/2 c. à café d'oignon en poudre",
+    "1/2 c. à café de paprika fumé",
+    "1/2 c. à café de poivre noir",
+    "1 c. à café de persil séché",
+    "1 c. à café de basilic séché",
+    "2 c. à soupe d'huile d'avocat",
+    "## Sauce crème au beurre",
+    "3 c. à soupe (45 g) de beurre, divisé (2 + 1, la dernière bien froide)",
+    "2 c. à soupe d'ail haché (environ 6 gousses)",
+    "5 c. à soupe (environ 80 g) de concentré de tomate",
+    "355 ml (1 1/2 tasse) de bouillon de poulet",
+    "530 ml (2 1/4 tasses) de crème 35 %",
+    "Le jus d'1/2 citron",
+    "## Pour servir",
+    "300 g (1 1/2 tasse) de riz cru (blanc ou basmati), cuit"
+   ],
+   "etapes": [
+    "Fais cuire le riz selon les indications du paquet et garde-le au chaud.",
+    "Dans un grand bol, mélange les crevettes bien épongées avec l'assaisonnement cajun, l'assaisonnement italien, l'ail en poudre, l'oignon en poudre, le paprika fumé, le poivre, le persil et le basilic.",
+    "Fais chauffer l'huile d'avocat dans une grande poêle à feu vif.",
+    "Saisis les crevettes 2 minutes de chaque côté (en deux fois si la poêle est trop pleine), puis retire-les de la poêle.",
+    "Baisse le feu à moyen et fais fondre 2 c. à soupe de beurre dans la même poêle. Ajoute l'ail haché et le concentré de tomate, et fais revenir en remuant 2 à 3 minutes, jusqu'à ce que le concentré fonce un peu.",
+    "Verse le bouillon de poulet et la crème en fouettant pour bien décoller les sucs.",
+    "Laisse mijoter 8 à 12 minutes, jusqu'à ce que la sauce épaississe et nappe le dos d'une cuillère.",
+    "Remets les crevettes dans la poêle, ajoute la dernière cuillère de beurre froid et le jus de citron, et mélange juste le temps de réchauffer les crevettes.",
+    "Sers aussitôt sur le riz chaud."
+   ],
+   "astuces": [
+    "Ne laisse pas mijoter les crevettes dans la sauce finie : une minute suffit, sinon elles deviennent caoutchouteuses.",
+    "Éponge très bien les crevettes avant de les assaisonner, c'est ce qui leur permet de bien dorer au lieu de bouillir.",
+    "L'assaisonnement cajun est déjà salé : goûte la sauce avant d'ajouter du sel.",
+    "Pour une version un peu plus légère, tu peux remplacer une partie de la crème 35 % par de la crème 15 % cuisine, la sauce sera simplement moins épaisse."
+   ],
+   "conservation": [
+    "2 jours maximum au réfrigérateur, dans une boîte hermétique (crevettes et riz séparés si possible).",
+    "Réchauffe doucement à la poêle à feu doux avec un trait de bouillon ou de lait pour détendre la sauce, sans faire bouillir pour ne pas durcir les crevettes.",
+    "La congélation n'est pas conseillée : la sauce à la crème a tendance à se séparer."
+   ],
+   "notes": "Recette « Butter-Cream Shrimp & Rice » de @_https.dasean, repérée sur Instagram (eatinghealthytoday), traduite et convertie en métrique. La publication ne donne ni le nombre de portions, ni la quantité de riz, ni les temps de cuisson : 6 portions, 300 g de riz cru et les temps indiqués sont une estimation de ma part. Nutrition estimée par portion avec la crème 35 %, environ 150 g de riz cuit et toute la sauce ; c'est un plat riche, surtout en lipides (la crème en apporte les trois quarts).",
+   "nutri": {
+    "kcal": 745,
+    "P": 37,
+    "G": 49,
+    "L": 43,
+    "F": 2
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
