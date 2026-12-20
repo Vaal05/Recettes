@@ -2012,6 +2012,70 @@
    "note": 0,
    "fav": false,
    "photo": null
+  },
+  {
+   "id": "soupe-poulet-reconfort",
+   "nom": "Soupe de poulet réconfort",
+   "emoji": "🍲",
+   "cat": "Soupe",
+   "diff": "Facile",
+   "portions": 2,
+   "actif": 30,
+   "cuisson": 120,
+   "auteur": "lagrande_bouffe",
+   "tags": [
+    "Poulet",
+    "Réconfort",
+    "Hiver",
+    "Bouillon maison"
+   ],
+   "desc": "Un vrai bouillon maison, doré et parfumé aux épices, avec du poulet effiloché et des vermicelles. Deux bols qui rappellent qu'on n'a pas forcément besoin de quelqu'un pour se faire du bien.",
+   "ingredients": [
+    "## Pour le bouillon",
+    "2 grosses cuisses de poulet",
+    "1 poireau",
+    "2 carottes",
+    "1 oignon",
+    "1 branche de céleri",
+    "3 gousses d'ail",
+    "1 os à moelle",
+    "1 bouquet garni",
+    "Environ 60 cl d'eau (juste de quoi couvrir)",
+    "1 c. à café de harissa (facultatif)",
+    "Le jus d'1/2 citron",
+    "1 filet d'huile",
+    "Paprika, cumin et curcuma",
+    "Sel et poivre",
+    "## Pour servir",
+    "2 poignées de vermicelles",
+    "Quelques brins de persil"
+   ],
+   "etapes": [
+    "Coupe grossièrement le poireau, les carottes, l'oignon, le céleri et l'ail : il faut juste que tout rentre dans la cocotte.",
+    "Assaisonne les cuisses de poulet avec le paprika, le cumin et le curcuma.",
+    "Dans la cocotte, fais-les bien dorer de chaque côté dans un filet d'huile. Elles n'ont pas besoin d'être cuites à cœur, seulement bien colorées à l'extérieur. Réserve-les.",
+    "Dans la même cocotte, mets les légumes et laisse-les bien dorer à leur tour. Sale et poivre.",
+    "Ajoute la harissa si tu en mets, puis le jus du demi-citron.",
+    "Remets le poulet dans la cocotte avec l'os à moelle : c'est lui qui donne tout son goût au bouillon.",
+    "Couvre d'eau juste à hauteur (environ 60 cl, pas plus sinon le bouillon perd son goût), ajoute le bouquet garni et laisse mijoter à feu doux 1 h 30 à 2 h.",
+    "Sors le poulet et effiloche-le à la fourchette (retire la peau et les os).",
+    "Filtre le bouillon pour ne garder que le liquide. Garde les légumes de côté (voir astuces).",
+    "Fais cuire les vermicelles à part, dans une casserole d'eau salée, puis égoutte-les.",
+    "Dans chaque bol, verse le bouillon chaud, ajoute le poulet effiloché, les vermicelles et un peu de persil ciselé."
+   ],
+   "astuces": "Ne fais pas cuire les vermicelles directement dans le bouillon : ils relâcheraient de l'amidon et le troubleraient. Ne jette pas les légumes filtrés : mixe-les avec un peu de crème, tu auras une deuxième soupe. Goûte le bouillon à la fin et rectifie le sel, il en a souvent besoin.",
+   "conservation": "Garde le bouillon avec le poulet 3 jours au frigo, et les vermicelles à part pour qu'ils ne gonflent pas. Le bouillon seul se congèle très bien (environ 3 mois).",
+   "notes": "Recette trouvée sur Instagram (lagrande_bouffe), pour 2 bols. Le temps actif est estimé ; la cuisson compte le dorage et 1 h 30 à 2 h de mijotage. La capture ne montre pas le plat, donc pas de photo de couverture : tu pourras ajouter la tienne.",
+   "nutri": {
+    "kcal": 530,
+    "P": 45,
+    "G": 34,
+    "L": 24,
+    "F": 2
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
