@@ -860,6 +860,90 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/wraps-poulet-croustillant-houmous.jpg"
+  },
+  {
+   "id": "apple-crumble-cake",
+   "nom": "Apple crumble cake",
+   "emoji": "🍎",
+   "cat": "Dessert",
+   "diff": "Moyenne",
+   "portions": 12,
+   "actif": 35,
+   "cuisson": 60,
+   "auteur": "nicook_off",
+   "tags": [
+    "Automne",
+    "Réconfortant",
+    "À partager"
+   ],
+   "desc": "Le gâteau le plus réconfortant de l'automne : un moelleux à la vanille, une couche de pommes caramélisées à la cannelle, un gros crumble à l'américaine et un filet de glaçage à l'érable.",
+   "ingredients": [
+    "## Pâte moelleuse à la vanille",
+    "120 g de beurre mou",
+    "125 g de cassonade",
+    "40 g de sucre blanc",
+    "2 œufs + 1 jaune",
+    "1 gousse de vanille",
+    "200 g de farine",
+    "8 g de levure chimique",
+    "1 pincée de fleur de sel",
+    "½ c. à café de cannelle",
+    "50 g de lait",
+    "150 g de crème fraîche épaisse",
+    "## Pommes caramélisées",
+    "500 g de pommes épluchées et vidées (environ 4 pommes)",
+    "30 g de beurre",
+    "30 g de cassonade",
+    "1 pincée de sel",
+    "1 c. à café de cannelle",
+    "10 g de maïzena",
+    "Le jus d'un demi-citron",
+    "## Crumble américain",
+    "140 g de farine",
+    "100 g de cassonade",
+    "20 g de sucre blanc",
+    "1 c. à café de cannelle (facultatif)",
+    "100 g de beurre fondu",
+    "1 pincée de sel",
+    "## Glaçage à l'érable",
+    "50 g de sucre glace",
+    "10 g de sirop d'érable",
+    "10 g de lait"
+   ],
+   "etapes": [
+    "Préchauffe le four à 180 °C (350 °F). Beurre un moule carré de 20 × 20 cm et chemise-le de papier sulfurisé, en le laissant dépasser sur deux côtés pour démouler facilement.",
+    "Prépare les pommes : coupe-les en petits dés (1 à 1,5 cm). Fais fondre le beurre dans une poêle, ajoute les pommes, la cassonade, le sel et la cannelle, puis laisse dorer 5 à 8 min à feu moyen en remuant. Elles doivent rester un peu fermes.",
+    "Délaie la maïzena dans le jus de citron, verse sur les pommes et mélange 1 min, jusqu'à ce que le jus nappe les morceaux. Laisse tiédir dans une assiette.",
+    "Prépare le crumble : mélange la farine, les sucres, la cannelle et le sel, puis verse le beurre fondu. Mélange du bout de la fourchette puis des doigts pour former de gros morceaux. Réserve au frigo.",
+    "Prépare la pâte : fouette le beurre mou avec la cassonade et le sucre jusqu'à ce que le mélange soit crémeux. Ajoute les œufs et le jaune un par un, puis les graines de la gousse de vanille.",
+    "Incorpore la crème et le lait, puis la farine, la levure, la fleur de sel et la cannelle. Mélange juste ce qu'il faut pour obtenir une pâte lisse et épaisse.",
+    "Étale la pâte dans le moule, répartis les pommes par-dessus, puis parsème le crumble en gros morceaux sur toute la surface.",
+    "Enfourne 45 à 55 min. Le crumble doit être bien doré et une pique plantée au centre doit ressortir sans pâte crue (un peu de pomme fondante, c'est normal). Si le dessus colore trop vite, couvre de papier aluminium.",
+    "Laisse tiédir au moins 30 min dans le moule. Mélange le sucre glace, le sirop d'érable et le lait jusqu'à obtenir un glaçage épais mais coulant, puis fais-le couler en filets sur le gâteau. Démoule et coupe en carrés."
+   ],
+   "astuces": [
+    "Choisis des pommes qui se tiennent à la cuisson et pas trop sucrées : Cortland, Spartan ou Honeycrisp au Québec, ou Granny Smith pour plus d'acidité.",
+    "Au Québec, la crème fraîche épaisse se trouve au rayon des produits laitiers (marque Liberté, par exemple). À défaut, une crème sure à 14 % fonctionne, avec un gâteau un peu moins riche.",
+    "Pour un crumble bien croquant, garde-le au frigo jusqu'au dernier moment et forme de vraies grosses pépites plutôt qu'un sable fin.",
+    "Si tu n'as pas de gousse de vanille, remplace-la par 1 c. à café d'extrait de vanille.",
+    "Attends que le gâteau soit tiède avant de glacer, sinon le glaçage fond et disparaît dans le crumble."
+   ],
+   "conservation": [
+    "2 jours à température ambiante sous une cloche ou un papier aluminium, ou 4 jours au frigo dans une boîte hermétique (sors-le 20 min avant de le déguster).",
+    "Se congèle en carrés, sans glaçage, jusqu'à 2 mois. Réchauffe quelques minutes au four à 160 °C pour redonner du croquant au crumble."
+   ],
+   "notes": "Recette d'Instagram (nicook_off). La publication ne donnait que les ingrédients : les étapes, la température (180 °C) et le temps de cuisson (45 à 55 min) sont mes estimations pour ce type de gâteau dans un moule de 20 × 20 cm, à surveiller lors du premier essai. Nutrition estimée par part (1/12) avec une crème fraîche à 30 % de matière grasse et des pommes moyennes ; en 9 grosses parts, compte environ 600 kcal.",
+   "nutri": {
+    "kcal": 450,
+    "P": 5,
+    "G": 57,
+    "L": 22,
+    "F": 2
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null,
+   "photoUrl": "photos/apple-crumble-cake.jpg"
   }
  ]
 }
