@@ -1951,6 +1951,67 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/poelee-champignons-ail.jpg"
+  },
+  {
+   "id": "pavlova-mangue-passion",
+   "nom": "Pavlova mangue passion",
+   "emoji": "🥭",
+   "cat": "Dessert",
+   "diff": "Moyenne",
+   "portions": 8,
+   "actif": 40,
+   "cuisson": 105,
+   "auteur": "ginie.healthylife",
+   "tags": [
+    "Fêtes",
+    "Fruits exotiques",
+    "Meringue",
+    "Végétarien"
+   ],
+   "desc": "Une meringue croustillante dehors et moelleuse dedans, une chantilly mascarpone à la vanille et des fruits frais mangue et passion. Le dessert léger et ensoleillé qui fait toujours son effet à Noël.",
+   "ingredients": [
+    "## Pour la meringue",
+    "3 blancs d'œufs (à température ambiante)",
+    "170 g de sucre en poudre",
+    "1 c. à café de jus de citron",
+    "1 c. à café de maïzena",
+    "## Pour imperméabiliser",
+    "40 g de chocolat blanc",
+    "20 g d'huile de pépins de raisin ou de tournesol",
+    "## Pour la crème",
+    "200 g de crème liquide entière (30 % MG minimum), bien froide",
+    "150 g de mascarpone, bien froid",
+    "2 c. à soupe de sucre glace",
+    "1 gousse de vanille",
+    "## Garniture",
+    "2 mangues",
+    "2 fruits de la passion",
+    "Coulis de mangue (facultatif)"
+   ],
+   "etapes": [
+    "Préchauffe le four à 90 °C (chaleur tournante si possible). Trace un cercle d'environ 20-22 cm sur une feuille de papier cuisson, retourne-la et pose-la sur une plaque.",
+    "Monte les blancs en neige au batteur. Quand ils commencent à mousser, ajoute le sucre en poudre petit à petit, en continuant de battre, jusqu'à obtenir une meringue ferme, lisse et brillante.",
+    "Ajoute le jus de citron et la maïzena et fouette encore quelques secondes pour bien les incorporer.",
+    "Poche (ou étale à la cuillère) la meringue dans le cercle, en relevant un peu les bords pour former un nid.",
+    "Enfourne pour environ 1 h 45 à 90 °C. Éteins le four et laisse la meringue refroidir complètement dedans, porte entrouverte.",
+    "Pendant ce temps, fais fondre le chocolat blanc et mélange-le avec l'huile. Badigeonne-en le fond de la meringue refroidie au pinceau et laisse figer : ça l'empêche de ramollir au contact de la crème.",
+    "Fends la gousse de vanille et gratte les graines. Monte au batteur la crème liquide avec le mascarpone, le sucre glace et les graines de vanille jusqu'à obtenir une chantilly bien ferme.",
+    "Épluche les mangues et coupe-les en dés ou en lamelles. Coupe les fruits de la passion en deux et récupère la pulpe.",
+    "Juste avant de servir, poche la chantilly sur la meringue, dispose la mangue, arrose de pulpe de passion et ajoute un filet de coulis si tu en as."
+   ],
+   "astuces": "Utilise un saladier et des fouets bien propres et secs, sans aucune trace de jaune : sinon les blancs ne montent pas. Ajoute le sucre très progressivement, la meringue est prête quand elle ne glisse pas si tu retournes le bol. Pour la chantilly, la crème et le mascarpone doivent sortir du frigo au dernier moment. Fais la meringue la veille si tu veux t'avancer : elle se garde très bien seule.",
+   "conservation": "La meringue seule se garde 2 à 3 jours dans une boîte hermétique, au sec (pas au frigo). Une fois garnie, la pavlova se mange le jour même ; les restes tiennent environ 24 h au frigo, mais la meringue ramollit.",
+   "notes": "Recette trouvée sur Instagram. La publication ne donne pas le nombre de parts ni la taille du cercle : j'ai supposé une pavlova d'environ 20-22 cm pour 8 personnes. Le temps actif est estimé, sans compter le refroidissement de la meringue (au moins 1 h).",
+   "nutri": {
+    "kcal": 345,
+    "P": 3,
+    "G": 38,
+    "L": 20,
+    "F": 1.5
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
