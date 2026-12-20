@@ -538,6 +538,180 @@
    "fav": false,
    "photo": null,
    "photoUrl": "photos/fondant-creme-marrons.jpg"
+  },
+  {
+   "id": "marinade-poulet-tandoori",
+   "nom": "Poulet mariné tandoori",
+   "emoji": "🍗",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 10,
+   "cuisson": 25,
+   "auteur": "lhomme_de_menage",
+   "tags": [
+    "Batch cooking",
+    "Congélation",
+    "Épicé"
+   ],
+   "desc": "Une marinade crémeuse au yaourt, à la pâte tandoori et au gingembre, à préparer à l'avance (et même à congeler) pour avoir un vrai repas maison les soirs de flemme.",
+   "ingredients": [
+    "600 g de poulet (blancs ou hauts de cuisse) en morceaux",
+    "## Marinade",
+    "150 g de yaourt nature",
+    "2 c. à soupe de pâte de tandoori",
+    "1 c. à café de paprika doux",
+    "2 gousses d'ail écrasées",
+    "1 c. à café de gingembre frais râpé",
+    "1 c. à soupe d'huile d'olive",
+    "1/2 citron (jus)",
+    "Sel, poivre"
+   ],
+   "etapes": [
+    "Dans un saladier ou un sac de congélation, mélange le yaourt, la pâte de tandoori, le paprika, l'ail, le gingembre, l'huile et le jus de citron. Sale et poivre.",
+    "Ajoute le poulet et masse bien pour qu'il soit enrobé de partout.",
+    "Laisse mariner au frigo au moins 1 h (idéalement quelques heures), ou congèle tel quel à plat dans le sac.",
+    "Préchauffe le four à 200 °C (400 °F). Étale le poulet sur une plaque couverte de papier cuisson.",
+    "Enfourne 20 à 25 min, jusqu'à ce que le poulet soit bien doré et cuit à cœur (74 °C / 165 °F)."
+   ],
+   "astuces": [
+    "Accompagnement suggéré : riz basmati et légumes grillés au four (ils peuvent cuire en même temps que le poulet).",
+    "Les hauts de cuisse restent plus moelleux que les blancs au four.",
+    "Passe 2-3 min sous le gril à la fin pour des bords bien grillés."
+   ],
+   "conservation": [
+    "Poulet mariné cru : 24 h au frigo, ou jusqu'à 3 mois au congélateur, à plat dans un sac bien fermé.",
+    "Décongèle une nuit au frigo, jamais à température ambiante.",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @lhomme_de_menage (Instagram, série de marinades de poulet à congeler). Températures en °F, temps de cuisson précis, durées de conservation et astuces sont mes ajouts. Nutrition estimée par portion (150 g de poulet cru), avec des blancs de poulet et un yaourt nature entier, sans l'accompagnement ; avec des hauts de cuisse, compte environ +60 kcal et +6 g de lipides.",
+   "nutri": {
+    "kcal": 255,
+    "P": 36,
+    "G": 4,
+    "L": 9,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "marinade-poulet-asiatique",
+   "nom": "Poulet mariné à l'asiatique",
+   "emoji": "🥢",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 10,
+   "cuisson": 10,
+   "auteur": "lhomme_de_menage",
+   "tags": [
+    "Batch cooking",
+    "Congélation",
+    "Rapide"
+   ],
+   "desc": "Sauce soja, gingembre, miel et sésame : une marinade sucrée-salée qui caramélise au wok en quelques minutes. Parfaite à sortir du congélateur un soir de semaine.",
+   "ingredients": [
+    "600 g de poulet (blancs ou hauts de cuisse) en morceaux",
+    "## Marinade",
+    "4 c. à soupe de sauce soja",
+    "1 c. à soupe d'huile de sésame",
+    "1 c. à soupe de miel",
+    "1 c. à soupe de vinaigre de riz",
+    "2 gousses d'ail écrasées",
+    "1 c. à café de gingembre frais râpé",
+    "1 c. à soupe de graines de sésame",
+    "2 tiges de cébette émincées"
+   ],
+   "etapes": [
+    "Mélange la sauce soja, l'huile de sésame, le miel, le vinaigre de riz, l'ail et le gingembre.",
+    "Ajoute le poulet et mélange bien. Garde les graines de sésame et la cébette pour la fin (ou mets-les dans la marinade si tu congèles, ça marche aussi).",
+    "Laisse mariner au moins 30 min au frigo, ou congèle à plat dans un sac.",
+    "Fais chauffer un wok ou une grande poêle à feu vif avec un filet d'huile neutre.",
+    "Saisis le poulet 6 à 10 min en remuant, jusqu'à ce qu'il soit doré, laqué et cuit à cœur.",
+    "Parsème de graines de sésame et de cébette au moment de servir."
+   ],
+   "astuces": [
+    "Accompagnement suggéré : riz vinaigré et aubergines laquées à la sauce soja.",
+    "Égoutte un peu le poulet avant de le saisir : trop de marinade dans le wok le fait bouillir au lieu de dorer.",
+    "Fais cuire en deux fois si ton wok est petit, pour garder le feu bien vif.",
+    "Le miel caramélise vite : surveille pour qu'il ne brûle pas."
+   ],
+   "conservation": [
+    "Poulet mariné cru : 24 h au frigo, ou jusqu'à 3 mois au congélateur, à plat dans un sac bien fermé.",
+    "Décongèle une nuit au frigo, jamais à température ambiante.",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @lhomme_de_menage (Instagram, série de marinades de poulet à congeler). Temps de cuisson, durées de conservation et astuces sont mes ajouts. Nutrition estimée par portion (150 g de poulet cru), avec des blancs de poulet et une sauce soja classique (pas allégée en sel), sans l'accompagnement ; cette marinade est assez salée (environ 1,5 g de sodium par portion).",
+   "nutri": {
+    "kcal": 250,
+    "P": 37,
+    "G": 6,
+    "L": 8,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
+  },
+  {
+   "id": "marinade-poulet-fajitas",
+   "nom": "Poulet mariné fajitas",
+   "emoji": "🌮",
+   "cat": "Plat",
+   "diff": "Facile",
+   "portions": 4,
+   "actif": 10,
+   "cuisson": 12,
+   "auteur": "lhomme_de_menage",
+   "tags": [
+    "Batch cooking",
+    "Congélation",
+    "Rapide"
+   ],
+   "desc": "Paprika fumé, cumin et citron vert : une marinade parfumée à saisir à la plancha, pour des fajitas ou un bol vite fait avec des poivrons poêlés.",
+   "ingredients": [
+    "600 g de poulet (blancs ou hauts de cuisse) en lanières",
+    "## Marinade",
+    "2 c. à soupe d'huile d'olive",
+    "1 citron vert (jus)",
+    "1 c. à café de paprika fumé",
+    "1 c. à café de cumin",
+    "1/2 c. à café d'ail en poudre",
+    "1/2 c. à café d'oignon en poudre",
+    "1/2 c. à café de piment doux",
+    "Quelques brins de coriandre fraîche ciselés",
+    "Sel, poivre"
+   ],
+   "etapes": [
+    "Mélange l'huile, le jus de citron vert, toutes les épices et la coriandre. Sale et poivre.",
+    "Ajoute les lanières de poulet et mélange bien.",
+    "Laisse mariner au moins 30 min au frigo, ou congèle à plat dans un sac.",
+    "Fais bien chauffer une plancha ou une poêle.",
+    "Saisis le poulet 8 à 12 min en le retournant, jusqu'à ce qu'il soit doré et cuit à cœur."
+   ],
+   "astuces": [
+    "Accompagnement suggéré : poêlée de poivrons et potatoes, ou en tortillas façon fajitas.",
+    "Ne laisse pas mariner plus de 24 h au frigo : le citron vert finit par rendre le poulet un peu farineux (au congélateur, il n'y a pas ce souci).",
+    "Garde un peu de coriandre fraîche pour le service, elle perd de son parfum à la congélation."
+   ],
+   "conservation": [
+    "Poulet mariné cru : 24 h au frigo, ou jusqu'à 3 mois au congélateur, à plat dans un sac bien fermé.",
+    "Décongèle une nuit au frigo, jamais à température ambiante.",
+    "Poulet cuit : 3 jours au frigo dans une boîte hermétique."
+   ],
+   "notes": "Recette de @lhomme_de_menage (Instagram, série de marinades de poulet à congeler). Temps de cuisson, durées de conservation et astuces sont mes ajouts. Nutrition estimée par portion (150 g de poulet cru), avec des blancs de poulet et toute l'huile de la marinade, sans l'accompagnement.",
+   "nutri": {
+    "kcal": 250,
+    "P": 35,
+    "G": 2,
+    "L": 11,
+    "F": 1
+   },
+   "note": 0,
+   "fav": false,
+   "photo": null
   }
  ]
 }
